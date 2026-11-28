@@ -1,0 +1,47 @@
+%==========================================================================
+%  Project 4 - Digital Product Launch
+%  An AI Academic Assistant for Students of the University of Tokyo
+%
+%  Main file. Compile with:
+%     latexmk -pdf -outdir=build/latex REPORT_PM.tex
+%  (or press Cmd+Option+B in VS Code with LaTeX Workshop)
+%
+%  Each member edits ONLY their own chapter file in chapters/.
+%==========================================================================
+\documentclass[11pt,a4paper,oneside]{report}
+\input{preamble}
+
+%------------------------------- Title page details -----------------------
+\newcommand{\reportuniversity}{Université Toulouse Capitole}
+\newcommand{\reportcourse}{Project Management}
+\newcommand{\reportinstructor}{[Instructor name]}
+\newcommand{\reporttitle}{An AI Academic Assistant for Students of the University of Tokyo}
+\newcommand{\reportsubtitle}{Project 4: Digital Product Launch}
+\newcommand{\reportdate}{December 2026}
+
+
+\begin{document}
+
+%------------------------------- Front matter -----------------------------
+\pagenumbering{roman}
+\input{frontmatter/titlepage}
+\input{frontmatter/abstract}
+\tableofcontents
+\listoffigures
+\listoftables
+\input{frontmatter/abbreviations}
+
+%------------------------------- Main matter ------------------------------
+\clearpage
+\pagenumbering{arabic}
+\input{chapters/01_introduction}
+\input{chapters/02_part1_bach}
+\input{chapters/03_part2_nhan}
+\input{chapters/04_part3_limon}
+\input{chapters/05_part4_quynhanh}
+
+%------------------------------- Back matter ------------------------------
+\bibliographystyle{apalike}
+\bibliography{references}
+
+\end{document}

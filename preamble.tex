@@ -1,0 +1,78 @@
+%==========================================================================
+%  preamble.tex -- shared settings for the whole report.
+%  Please do not add packages here without telling the team.
+%==========================================================================
+
+%------------------------------- Encoding & fonts -------------------------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+
+%------------------------------- Page layout ------------------------------
+\usepackage[a4paper,top=2.5cm,bottom=2.5cm,left=2.7cm,right=2.3cm,headheight=14pt]{geometry}
+\usepackage{setspace}
+\setstretch{1.15}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+
+%------------------------------- Tables & figures -------------------------
+\usepackage{array,tabularx,booktabs,longtable}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf,skip=4pt}
+\setlength{\textfloatsep}{10pt}
+\setlength{\intextsep}{8pt}
+\renewcommand{\arraystretch}{1.15}
+\graphicspath{{figures/}}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,calc}
+
+%------------------------------- Lists of tables/figures in TOC -----------
+\usepackage[nottoc]{tocbibind}
+
+%------------------------------- Citations --------------------------------
+\usepackage[round,authoryear]{natbib}
+\setlength{\bibsep}{2pt}
+
+%------------------------------- Headers and footers ----------------------
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\fancyhead[L]{\small\nouppercase{\leftmark}}
+\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+%------------------------------- Chapter heading style --------------------
+\makeatletter
+\def\@makechapterhead#1{%
+  \vspace*{10pt}%
+  {\parindent\z@\raggedright\normalfont
+   \ifnum\c@secnumdepth>\m@ne
+     {\large\scshape Chapter \thechapter}\par\nobreak\vspace{6pt}%
+   \fi
+   {\LARGE\bfseries #1}\par\nobreak
+   \vspace{6pt}\hrule\vspace{18pt}}}
+\def\@makeschapterhead#1{%
+  \vspace*{10pt}%
+  {\parindent\z@\raggedright\normalfont
+   {\LARGE\bfseries #1}\par\nobreak
+   \vspace{6pt}\hrule\vspace{18pt}}}
+\makeatother
+
+% Author line under a chapter title:  \chapterauthor{Name}{Role}
+\newcommand{\chapterauthor}[2]{%
+  \vspace*{-10pt}{\itshape Written by #1, #2}\par\vspace{10pt}}
+
+%------------------------------- Hyperlinks (load last) -------------------
+\renewcommand{\bibname}{References}
+
+\usepackage[hidelinks]{hyperref}

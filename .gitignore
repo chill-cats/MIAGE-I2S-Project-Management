@@ -1,2 +1,20 @@
+# Build output goes to build/latex/; only the final PDF is tracked
 build/*/**
-!build/latex/main.pdf
+!build/latex/REPORT_PM.pdf
+
+# LaTeX files if someone compiles in the repo root
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+/REPORT_PM.pdf
+
+# macOS
+.DS_Store

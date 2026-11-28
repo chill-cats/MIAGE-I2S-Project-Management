@@ -1,7 +1,7 @@
 # LaTeX setup and build guide
 
-This repository contains the project document in [`main.tex`](./main.tex). The
-compiled PDF is written to `build/latex/main.pdf` and is intentionally tracked
+This repository contains the project document in [`REPORT_PM.tex`](./REPORT_PM.tex). The
+compiled PDF is written to `build/latex/REPORT_PM.pdf` and is intentionally tracked
 in Git; all other LaTeX build files are ignored.
 
 ## One-time setup
@@ -37,24 +37,24 @@ can see the MacTeX path.
 
 ## Configure LaTeX Workshop for this project
 
-Open the repository folder, rather than only [`main.tex`](./main.tex), in VS
+Open the repository folder, rather than only [`REPORT_PM.tex`](./REPORT_PM.tex), in VS
 Code. The included workspace configuration in
 [`.vscode/settings.json`](./.vscode/settings.json) already tells LaTeX Workshop
 to put generated files in `build/latex/`. No additional configuration is needed.
 
 If VS Code asks whether you trust the folder, choose **Yes, I trust the
 authors** so extensions can run the LaTeX build command. The repository's ignore
-rules retain only `build/latex/main.pdf` for version control.
+rules retain only `build/latex/REPORT_PM.pdf` for version control.
 
 ## Build the PDF
 
-Open [`main.tex`](./main.tex), then use one of these options:
+Open [`REPORT_PM.tex`](./REPORT_PM.tex), then use one of these options:
 
 - Press `Ctrl+Alt+B` on Windows/Linux or `Cmd+Option+B` on macOS.
 - Or open the Command Palette and select **LaTeX Workshop: Build LaTeX project**.
 
 LaTeX Workshop uses its default `latexmk` PDF recipe and writes the result to
-`build/latex/main.pdf`. Select **View LaTeX PDF** from the editor toolbar or
+`build/latex/REPORT_PM.pdf`. Select **View LaTeX PDF** from the editor toolbar or
 Command Palette to preview it within VS Code.
 
 ## Build from a terminal
@@ -62,13 +62,13 @@ Command Palette to preview it within VS Code.
 From the repository root, run:
 
 ```sh
-latexmk -pdf -interaction=nonstopmode -synctex=1 -outdir=build/latex main.tex
+latexmk -pdf -interaction=nonstopmode -synctex=1 -outdir=build/latex REPORT_PM.tex
 ```
 
 To remove generated build files before a clean rebuild, run:
 
 ```sh
-latexmk -C -outdir=build/latex main.tex
+latexmk -C -outdir=build/latex REPORT_PM.tex
 ```
 
 The clean command removes generated files, including the PDF. Rebuild afterward
@@ -82,5 +82,5 @@ before committing if you want the current PDF included in Git.
   on TeX Live/MacTeX, install the package named in the error or use the full
   distribution.
 - **Build errors:** open the LaTeX Workshop **Output** panel and select
-  `LaTeX Workshop` to see the first error. Correct it in [`main.tex`](./main.tex)
+  `LaTeX Workshop` to see the first error. Correct it in [`REPORT_PM.tex`](./REPORT_PM.tex)
   and build again.
