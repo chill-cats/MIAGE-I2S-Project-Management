@@ -326,18 +326,18 @@ and platform work must be estimated once, rather than charged in full to every s
 \toprule
 Rank & User story & BV & TC & RR/OE & CoD & Size & WSJF \\
 \midrule
-1 & US8: Human support & 5 & 8 & 13 & 26 & 3 & 8.67 \\
-2 & US10: Feedback & 5 & 8 & 8 & 21 & 3 & 7.00 \\
-3 & US4: Reminders & 8 & 8 & 3 & 19 & 3 & 6.33 \\
-4 & US9: Content maintenance & 8 & 8 & 13 & 29 & 5 & 5.80 \\
-5 & US3: Deadline overview & 13 & 13 & 5 & 31 & 8 & 3.88 \\
-6 & US1: Sign-in & 8 & 8 & 13 & 29 & 8 & 3.63 \\
-6 & US7: Bilingual access & 13 & 8 & 8 & 29 & 8 & 3.63 \\
-8 & US6: Late Specialization & 8 & 5 & 5 & 18 & 5 & 3.60 \\
-9 & US5: Study planner & 13 & 8 & 5 & 26 & 8 & 3.25 \\
-10 & US2: Academic answers & 13 & 8 & 8 & 29 & 13 & 2.23 \\
-11 & US12: Resource recommendations & 5 & 3 & 3 & 11 & 8 & 1.38 \\
-12 & US11: Exam preparation & 8 & 3 & 3 & 14 & 13 & 1.08 \\
+1 & US8 --- Human support & 5 & 8 & 13 & 26 & 3 & 8.67 \\
+2 & US10 --- Feedback & 5 & 8 & 8 & 21 & 3 & 7.00 \\
+3 & US4 --- Reminders & 8 & 8 & 3 & 19 & 3 & 6.33 \\
+4 & US9 --- Content maintenance & 8 & 8 & 13 & 29 & 5 & 5.80 \\
+5 & US3 --- Deadline overview & 13 & 13 & 5 & 31 & 8 & 3.88 \\
+6 & US1 --- Sign-in & 8 & 8 & 13 & 29 & 8 & 3.63 \\
+6 & US7 --- Bilingual access & 13 & 8 & 8 & 29 & 8 & 3.63 \\
+8 & US6 --- Late Specialization & 8 & 5 & 5 & 18 & 5 & 3.60 \\
+9 & US5 --- Study planner & 13 & 8 & 5 & 26 & 8 & 3.25 \\
+10 & US2 --- Academic answers & 13 & 8 & 8 & 29 & 13 & 2.23 \\
+11 & US12 --- Resource recommendations & 5 & 3 & 3 & 11 & 8 & 1.38 \\
+12 & US11 --- Exam preparation & 8 & 3 & 3 & 14 & 13 & 1.08 \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -378,7 +378,70 @@ example, increasing US8's size from 3 to 5 lowers its score to $26/5=5.20$, belo
 Scores and ordering are revisited when estimates, dependencies or pilot evidence change.
 
 \section{Story Point Estimation}\label{sec:p2-estimation}
-[To be written by Nhan.]
+Story points express the relative effort required to complete a user story, considering
+complexity, workload and uncertainty. They do not represent a fixed number of hours or
+days. The team uses the Fibonacci scale of 1, 2, 3, 5, 8 and 13, with larger values
+reflecting greater effort or uncertainty.
+
+During backlog refinement, the Product Owner explains each story and its acceptance criteria.
+Developers estimate independently using Planning Poker, reveal their estimates together,
+discuss differences and repeat until they reach an agreed estimate. US10, the feedback function,
+is proposed as a three-point reference story because it involves a relatively simple submission
+and review workflow.
+
+\begin{table}[H]
+\centering\small
+\caption[Proposed story point estimates]{Proposed story point estimates, consistent with the job sizes used in Table~\ref{tab:p2-wsjf}.}\label{tab:p2-points}
+\begin{tabularx}{\linewidth}{@{}L{4.4cm}C{1.3cm}Y@{}}
+\toprule
+User story & Points & Main reason \\
+\midrule
+US1: Sign-in & 8 & University authentication, access controls and personal academic context. \\
+\addlinespace
+US2: Academic answers & 13 & Official-source retrieval, answer generation, citations and uncertainty handling. \\
+\addlinespace
+US3: Deadline overview & 8 & Combining dates from different systems and checking their consistency. \\
+\addlinespace
+US4: Reminders & 3 & Notification preferences and scheduling, assuming deadline data are available. \\
+\addlinespace
+US5: Study planner & 8 & Creating, rescheduling and tracking tasks alongside academic deadlines. \\
+\addlinespace
+US6: Late Specialization & 5 & Presenting validated rules and guidance within the existing assistant. \\
+\addlinespace
+US7: Bilingual access & 8 & Language switching, interface localisation and consistency checks. \\
+\addlinespace
+US8: Human support & 3 & Providing validated contacts through the existing interface. \\
+\addlinespace
+US9: Content maintenance & 5 & Authorised editing, publication and recording updates. \\
+\addlinespace
+US10: Feedback & 3 & Rating submission, optional comments and staff review. \\
+\addlinespace
+US11: Exam preparation & 13 & Explanations grounded in authorised material and academic-integrity controls. \\
+\addlinespace
+US12: Resource recommendations & 8 & Resource matching, catalogue integration and access restrictions. \\
+\midrule
+\textbf{MVP subtotal (US1--US10)} & \textbf{64} & April 2027 pilot scope. \\
+\textbf{After-pilot subtotal (US11--US12)} & \textbf{21} & Learning-support extensions. \\
+\textbf{Total} & \textbf{85} & Provisional estimates, subject to validation by developers; shared enabling work is estimated separately. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+These are temporary estimates for the simulated case and match the job-size assumptions as used in WSJF calculation.
+Developers are required to validate them before each sprint planning. Estimation must taken into accounts testing and
+implementation that satisfy the acceptance criterias.
+These 85 points do not represent the whole project workload because there are shared infrastructure works, refactorings,
+privacy assessment and other enabling work are track separately.
+
+The big stories with 13 points should examined to be split into smaller, independently testable stories before sprint selection.
+For example, academic questions could be divided into registration question and course specific questions.
+
+The time forcast for each sprint will be derived from observed team velocity - the points completed to the Definition of Done
+during a sprint - together with team capacity and dependencies.
+We do not provide reliable velocity estimation before development starts.
+Inherently, we do not establish that the 64-points MVP can be achieved at the April deadline.
+After the first sprint, the team will review the forcast and update estimation and WSJF scores
+when new information becomes available.
 
 % Slide 8
 \section{Development Approach: Hybrid and Scrum}
