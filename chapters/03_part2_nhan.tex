@@ -445,7 +445,102 @@ when new information becomes available.
 
 % Slide 8
 \section{Development Approach: Hybrid and Scrum}
-[To be written by Nhan.]
+The project adopts a hybrid approach: predictive planning establishes the scope, budget,
+milestones and approval gates, while Scrum supports incremental product development through
+two-week sprints \citep{pmi2021,schwaber2020}. This approach fits the university's fixed
+academic calendar and privacy requirements while allowing the team to refine the assistant
+using student feedback.
+
+The Steering Committee controls the approved project baseline and major changes. Within
+these boundaries, the Product Owner can reorder the backlog as needs and evidence evolve.
+The April 2027 pilot and October 2027 launch remain key milestones; completing a sprint
+does not automatically authorise deployment.
+
+\subsection{Scrum responsibilities}
+
+Table~\ref{tab:p2-scrum-roles} distinguishes Scrum accountabilities from the project's
+governance and stakeholder responsibilities. The Scrum Master must be designated before
+the first sprint; this role is not automatically assigned to the Project Manager.
+
+\begin{table}[H]
+\centering\small
+\caption[Scrum and governance responsibilities]{Scrum and governance responsibilities in the project.}\label{tab:p2-scrum-roles}
+\begin{tabularx}{\linewidth}{@{}L{4.0cm}Y@{}}
+\toprule
+Role & Responsibility \\
+\midrule
+Product Owner --- Nhan & Defines and communicates the Product Goal, orders the backlog, clarifies user needs and acceptance criteria, and incorporates stakeholder feedback. \\
+\addlinespace
+Scrum Master --- to be designated & Helps the team apply Scrum, supports effective events and causes impediments to the team's progress to be removed. \\
+\addlinespace
+Developers --- cross-functional delivery team & Design, build, integrate and test the assistant; estimate work; maintain the Sprint Backlog; and produce usable increments meeting the Definition of Done. \\
+\addlinespace
+Project Manager --- Bach & Coordinates the overall schedule, budget, dependencies and reporting to the Steering Committee. This governance role is separate from Scrum accountabilities. \\
+\addlinespace
+Stakeholders and sponsor & Students, academic affairs, \acrshort{it}, faculty and privacy representatives provide feedback and specialist validation. The sponsor retains formal acceptance authority. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The Product Goal is to provide a reliable bilingual assistant that helps students find
+academic information and organise their studies. For the pilot, the team focuses on
+delivering US1--US10 and satisfying the agreed release conditions. The Product Backlog
+supports this goal; each Sprint Backlog contains a Sprint Goal, selected items and the
+developers' delivery plan. Each increment must meet the shared Definition of Done
+\citep{schwaber2020}.
+
+\subsection{Sprint organisation}
+
+Table~\ref{tab:p2-scrum-events} describes how the team will organise its two-week sprints.
+Backlog refinement is an ongoing activity rather than a separate formal Scrum event.
+
+\begin{table}[H]
+\centering\small
+\caption[Sprint events and backlog refinement]{Sprint events and backlog refinement.}\label{tab:p2-scrum-events}
+\begin{tabularx}{\linewidth}{@{}L{3.2cm}Y@{}}
+\toprule
+Activity & Application to the project \\
+\midrule
+Sprint Planning & Agree on a Sprint Goal and select ready backlog items according to priority, dependencies and team capacity. Developers decide how much work they can undertake and plan how to deliver it. \\
+\addlinespace
+Daily Scrum & Developers hold a 15-minute meeting each working day to inspect progress towards the Sprint Goal and adapt their plan. \\
+\addlinespace
+Backlog refinement & Clarify upcoming stories, review acceptance criteria, split large items and update estimates throughout development. \\
+\addlinespace
+Sprint Review & Inspect the usable increment with relevant stakeholders, discuss results and adapt the backlog. Student representatives assess usefulness, while university specialists validate content and constraints. \\
+\addlinespace
+Sprint Retrospective & Identify improvements to collaboration, development and testing, and select practical actions for the next sprint. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Development begins on 11 January 2027, following the baseline in Part~1. Early sprints
+address university authentication, validated content, integration risks and privacy
+assessment. Subsequent sprints deliver complete student journeys, such as viewing a
+deadline and adding a related study task. Japanese and English support, accessibility and
+security are incorporated throughout development. During a sprint, developers and the
+Product Owner may clarify or renegotiate scope as they learn, without endangering the
+Sprint Goal or reducing quality.
+
+\subsection{Quality and release control}
+
+A story is complete only when it meets its acceptance criteria and the shared Definition
+of Done. This includes code review, successful functional and integration tests, relevant
+bilingual and accessibility checks, security checks, and updated documentation. Unfinished
+work returns to the Product Backlog for reconsideration rather than being counted as
+completed or presented as part of a usable increment.
+
+The team produces a usable increment each sprint, but release follows university governance.
+The \acrshort{pia} must be approved before real student data are used, deployments must
+avoid examination periods, and the pilot and university-wide launch must satisfy the
+acceptance criteria established in Table~\ref{tab:p1-scope}. The 10 September 2027
+go/no-go decision considers product quality, pilot feedback and operational readiness.
+
+Progress is assessed through completed increments, remaining backlog, defects and
+stakeholder feedback. Observed velocity supports forecasting after the first sprints;
+it is not an individual productivity target. If forecasts threaten the agreed milestones,
+the Product Owner and Project Manager propose corrective action, with changes to baseline
+commitments submitted to the Steering Committee.
 
 \section{Product Mockup (optional)}
 [To be written by Nhan.]
