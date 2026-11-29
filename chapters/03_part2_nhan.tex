@@ -10,10 +10,157 @@
 
 % Slide 5
 \section{Product Vision and Feature List}
-[To be written by Nhan.]
+
+\subsection{Product vision}
+
+The product vision translates the needs and scope established in Part~1 into a shared direction
+for product decisions.
+
+In summarize, the assistant serves all \acrshort{utokyo} students, with initial emphasis
+on first-year students at Komaba preparing for Late Specialization and international students
+who need reliable information in English.
+
+\begin{quote}
+For \acrshort{utokyo} students who need to organise their studies and navigate fragmented
+academic information, the \acrshort{ai} Academic Assistant is a secure, bilingual web and mobile
+service that brings trusted answers, deadlines and personalised study guidance into one place.
+By connecting official university sources with each student's academic context, it helps
+students plan their next steps, prepare for examinations and reach the right human support
+when needed.
+\end{quote}
+
+The product competitive value is its ability to connect with validated university information
+and read-only data from \acrshort{utas} and \acrshort{utol}. All answers should indicate their
+source and it must lead student to an appropriate university contact if the answer cannot be
+reliably answered. This supports the sponsor's preference for more depenable features and
+student's request for a weekly view of their commitments, as indicated in Table~\ref{tab:p1-int}.
+
+Success means both useful student support and fewer routine inquiries for staff. The product
+therefore contributes to the Part~1 targets of 35\% monthly active users by January 2028,
+a 30\% reduction in repeated inquiries in the first semester after launch, and satisfaction
+of at least 4.0 out of 5. These are planning targets from the case baseline, rather than
+demonstrated benefits. Delivery follows the same milestones: a pilot for at least 1{,}000
+first-year students in April 2027 and availability to all students by 1 October 2027.
+
+\subsection{Feature list}
+
+Table~\ref{tab:p2-features} defines the product-level features derived from the scope statement
+in Table~\ref{tab:p1-scope}. These features provide the basis for the user stories and backlog;
+they do not imply that every feature will be included in the first pilot. The following
+section defines the \acrshort{mvp}, preserving Part~1's commitment to bilingual content,
+deadlines and study planning.
+
+\begingroup
+\small
+\begin{longtable}{@{}L{0.7cm}L{3.3cm}L{11.0cm}@{}}
+\caption[Product feature list]{Product feature list aligned with the Part~1 scope.}\label{tab:p2-features}\\
+\toprule
+ID & Feature & Function and user value \\
+\midrule
+\endfirsthead
+\toprule
+ID & Feature & Function and user value \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+F1 & University sign-in and personal context & Sign in with a \acrshort{utokyo} Account and retrieve authorised, read-only information from \acrshort{utas} and \acrshort{utol}, so the product can give guidance relevant to the student's courses without changing university records. \\
+\addlinespace
+F2 & Trusted academic questions and answers & Answer questions about courses, procedures and academic rules using validated university documents, with source references. Make uncertainty visible and direct unresolved questions to academic affairs or an advisor. \\
+\addlinespace
+F3 & Deadline overview and reminders & Bring relevant registration, assignment and examination dates into one view and provide reminders, helping students act on time despite information being spread across systems. \\
+\addlinespace
+F4 & Personalised study planner & Help students organise weekly study tasks around courses and deadlines, including preparation for Late Specialization using validated Junior Division rules. Support planning without promising admission to a department. \\
+\addlinespace
+F5 & Exam preparation support & Help students structure revision and understand course concepts using authorised learning material. Support learning while excluding answers to graded examinations and the writing of assessed reports. \\
+\addlinespace
+F6 & Learning resource recommendations & Recommend relevant course resources and library catalogue items to support students' learning needs. Use faculty material only with permission and respect existing access rights. \\
+\addlinespace
+F7 & Guidance and human referral & Help students identify suitable academic, library, counselling or disability support services and find their contact information. Human staff retain responsibility for advice requiring professional judgement. \\
+\addlinespace
+F8 & Bilingual web and mobile access & Provide Japanese and English interfaces and content on the web, iOS and Android, with equivalent core functions and accessible interaction for first-year and international students. \\
+\addlinespace
+F9 & Administration and service feedback & Give authorised staff a console to maintain validated content and review service feedback. Provide consent-based, anonymised summaries of recurring questions and difficult topics to guide improvements. \\
+\end{longtable}
+\endgroup
+
+\subsection{Product boundaries and quality requirements}
+
+Privacy, reliability and accessibility apply across the feature list. The service must host
+data in Japan, prohibit model training on student data, use analytics only with consent,
+and meet \acrshort{appi} and applicable \acrshort{gdpr} requirements. The \acrshort{pia} must be
+approved before real student data are used. Student questions must not become a basis for
+grading or individual academic surveillance.
+
+The acceptance baseline remains that of Part~1: at least 90\% correct answers on a validated
+500-question test set in each language, no critical error on rules or dates, 95\% of responses
+within five seconds, at least 99.5\% availability, \acrshort{wcag} 2.1 AA accessibility, and no
+open critical or high security findings. These requirements constrain how each feature is
+designed and accepted.
+
+The assistant does not write assessed reports, answer graded examinations, grade students,
+replace advisors or counselling services, or modify records in \acrshort{utas} or
+\acrshort{utol}. Services for staff or alumni, additional languages and development of an
+in-house language model remain outside the agreed scope. Any expansion requires the change
+control process defined in Part~1.
 
 \section{Minimum Viable Product}
-[To be written by Nhan.]
+The \acrshort{mvp} should let a first-year Komaba student answer three questions:
+``What do I need to know, what is due, and what should I study this week?'' It is the
+smallest usable version of the assistant that can test whether trusted bilingual information
+and a weekly study overview help students manage their academic commitments. In line with
+Part~1, it will be released to a pilot of at least 1{,}000 first-year students at Komaba
+at the start of the S Semester in April 2027.
+
+The pilot focuses on Junior Division courses, procedures and deadlines. This limits the
+content that must be validated while retaining the functions most requested in the
+stakeholder interviews. Table~\ref{tab:p2-mvp} links the minimum scope to the feature list.
+
+\begin{table}[H]
+\centering\small
+\caption[Minimum viable product scope]{Minimum viable product scope for the Komaba pilot.}\label{tab:p2-mvp}
+\begin{tabularx}{\linewidth}{@{}L{3.5cm}Y@{}}
+\toprule
+Feature reference & Minimum functionality \\
+\midrule
+F1: Sign-in and context & \acrshort{utokyo} Account authentication and authorised, read-only access to relevant course and deadline data from \acrshort{utas} and \acrshort{utol}. \\
+\addlinespace
+F2: Trusted answers & Japanese and English answers to common questions about first-year courses, registration and Junior Division rules, supported by official source references. \\
+\addlinespace
+F3: Deadlines & A weekly view of relevant registration, assignment and examination deadlines, with reminders. \\
+\addlinespace
+F4: Study planning & A basic planner in which students organise study and revision tasks around courses and deadlines, including initial Late Specialization preparation based on validated rules. \\
+\addlinespace
+F7: Human referral & Relevant university contact details or links when the assistant cannot answer reliably or a student needs individual advice. \\
+\addlinespace
+F8: Bilingual access & Core functions available in Japanese and English on web and mobile, with accessible interaction on iOS and Android devices. \\
+\addlinespace
+F9: Administration & A basic console for authorised staff to maintain approved information and review student feedback. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Advanced exam tutoring and explanations of course concepts (F5), personalised library and
+learning resource recommendations (F6), and faculty-facing analytics within F9 are deferred
+until after pilot feedback. Basic revision scheduling remains part of F4. Expansion to
+other faculties follows the validation of their content before the university-wide launch
+on 1 October 2027.
+
+The MVP products must comply with the quality requirements established in Part~1. Before real
+student data are used, \acrshort{pia} must be approved. The hosting will be in Japan, with
+read-only intergrations. The model does not allowed to be trained on student data.
+Before release, the agreed answer accuracy, response time, availability, security and accessibility criteria
+must be meet as in Table~\ref{tab:p1-score}, with all \acrshort{mvp} user stories meeting
+the Definition of Done. Pilot student's satisfaction must reach at least 80\%, and formal
+acceptance depends on the sponsor.
+
+The pilot runs through the July examinations. Student feedback, consent-based usage
+measurement, answer-quality checks and comparison of repeated inquiries with a pre-pilot
+baseline will inform backlog changes. The team will assess whether students return to the
+assistant, use the planner and find the information reliable.
+
+We reserve the 35\% monthly active user and 30\% inquiry-reduction targets as post-launch objectives;
+Feedbacks from pilot phase will decide the rediness to deploy at university scale.
 
 % Slide 6
 \section{User Stories and Acceptance Criteria}
