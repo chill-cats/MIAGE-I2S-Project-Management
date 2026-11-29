@@ -35,6 +35,13 @@ or press `Cmd+Option+B` / `Ctrl+Alt+B` in VS Code with LaTeX Workshop.
 
 ## Rules for working together
 
+Abbreviations are defined centrally in [acronyms.tex](./acronyms.tex) with
+`\newacronym{key}{SHORT}{Long form}`. Use `\acrshort{key}` for short forms,
+`\acrshortpl{key}` for plurals, `\acrfull{key}` for an explicit expansion,
+or `\gls{key}` for expansion on first use. Keep short forms in tables and headings.
+The front-matter list uses `\printnoidxglossary`, so the usual `latexmk` build
+requires no separate `makeglossaries` command.
+
 1. **Edit only your own chapter file.** Changes to `REPORT_PM.tex`, `preamble.tex` or the
    front matter are agreed in the group first.
 2. **Label prefixes** so references never clash:

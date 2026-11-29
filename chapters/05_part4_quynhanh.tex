@@ -10,9 +10,9 @@
 \setlength{\tabcolsep}{3pt}% narrow column padding for the wide tables in this chapter
 \setlength{\LTcapwidth}{\textwidth}
 
-This chapter defines controls for the AI Academic Assistant at the University of Tokyo (UTokyo), aligned with Part 1 and the updated total project budget of EUR 150,000. It is a planning document, not evidence of completed execution. The budget replaces the earlier JPY 100 million assumption; Part 1 and Part 3 must be reconciled.
+This chapter defines controls for the \acrshort{ai} Academic Assistant at the University of Tokyo (\acrshort{utokyo}), aligned with Part 1 and the updated total project budget of \acrshort{eur} 150,000. It is a planning document, not evidence of completed execution. The budget replaces the earlier \acrshort{jpy} 100 million assumption; Part 1 and Part 3 must be reconciled.
 
-\paragraph{Product and delivery baseline} The bilingual Japanese/English web, iOS and Android assistant uses official university documents and read-only UTAS/UTOL data. Proposed MVP priorities for April 2027 are UTokyo Account sign-in, bilingual course and deadline information, reminders and a weekly study planner supporting Late Specialization. Exam preparation, learning-resource recommendations, library integration, human-advisor referral and the administration console remain in the full scope; their precise increment allocation is for Part 2. No graded exam answers, report writing, automated grading or record modification is allowed. A sprint is a fixed two-week Scrum cycle producing a usable increment; the first starts 11 January 2027. The Product Owner confirms Sprint Goals and backlog priorities with Developers, who plan their work; the Scrum Master facilitates Scrum effectiveness. Sprint allocation and capacity remain subject to Parts 2 and 3.
+\paragraph{Product and delivery baseline} The bilingual Japanese/English web, iOS and Android assistant uses official university documents and read-only \acrshort{utas}/\acrshort{utol} data. Proposed \acrshort{mvp} priorities for April 2027 are \acrshort{utokyo} Account sign-in, bilingual course and deadline information, reminders and a weekly study planner supporting Late Specialization. Exam preparation, learning-resource recommendations, library integration, human-advisor referral and the administration console remain in the full scope; their precise increment allocation is for Part 2. No graded exam answers, report writing, automated grading or record modification is allowed. A sprint is a fixed two-week Scrum cycle producing a usable increment; the first starts 11 January 2027. The Product Owner confirms Sprint Goals and backlog priorities with Developers, who plan their work; the Scrum Master facilitates Scrum effectiveness. Sprint allocation and capacity remain subject to Parts 2 and 3.
 
 \section{Risk Management}\label{sec:p4-risk-management}
 The project considers both threats and opportunities. Tables~\ref{tab:p4-threats} and~\ref{tab:p4-opportunities} combine identification, ownership, response and contingency. Mitigation reduces likelihood or impact; avoidance eliminates a threat or its source. Escalation refers decisions beyond delegated authority. Enhancement increases opportunity likelihood or benefit; sharing allocates opportunity ownership to a suitable partner under an agreed arrangement. No numerical risk scores are assumed.
@@ -20,24 +20,24 @@ The project considers both threats and opportunities. Tables~\ref{tab:p4-threats
 \begin{longtable}{@{}L{0.055\linewidth}L{0.245\linewidth}L{0.105\linewidth}L{0.105\linewidth}L{0.20\linewidth}L{0.20\linewidth}@{}}
 \caption{Threat register and planned responses}\label{tab:p4-threats}\\
 \toprule
-\textbf{ID} & \textbf{Threat, cause and impact} & \textbf{Strategy} & \textbf{Owner} & \textbf{Preventive response} & \textbf{Trigger / contingency} \\
+\textbf{\acrshort{id}} & \textbf{Threat, cause and impact} & \textbf{Strategy} & \textbf{Owner} & \textbf{Preventive response} & \textbf{Trigger / contingency} \\
 \midrule\endfirsthead
 \caption[]{Continued from previous page}\\
 \toprule
-ID & Threat, cause and impact & Strategy & Owner & Preventive response & Trigger / contingency \\
+\acrshort{id} & Threat, cause and impact & Strategy & Owner & Preventive response & Trigger / contingency \\
 \midrule\endhead
 \bottomrule
 \multicolumn{6}{@{}l@{}}{\footnotesize Source: Authors' proposed project plan.} \\
 \endlastfoot
-T01 & Inaccurate AI information: outdated Japanese/English sources or model errors; incorrect decisions; loss of trust & Mitigate & AI Lead & Verified sources, evaluation, uncertainty disclosure & Critical factual error; restrict, correct and retest \\
-T02 & Integration failure: UTAS/UTOL interfaces unavailable by sprint 4; missing features; delay and cost & Mitigate & Technical Lead & Prototype read-only access with IT from sprint 1 & Failed integration; assess alternatives and replan \\
+T01 & Inaccurate \acrshort{ai} information: outdated Japanese/English sources or model errors; incorrect decisions; loss of trust & Mitigate & \acrshort{ai} Lead & Verified sources, evaluation, uncertainty disclosure & Critical factual error; restrict, correct and retest \\
+T02 & Integration failure: \acrshort{utas}/\acrshort{utol} interfaces unavailable by sprint 4; missing features; delay and cost & Mitigate & Technical Lead & Prototype read-only access with \acrshort{it} from sprint 1 & Failed integration; assess alternatives and replan \\
 T03 & Unauthorized data access: weak controls or vulnerabilities; exposure and reputational harm & Mitigate & Security Lead & Access controls, encryption, testing & Suspected breach; contain and assess notification \\
-T04 & Regulatory non-compliance: inadequate assessment; redesign or deployment restrictions & Avoid / Mitigate & PM & Start PIA in sprint 1; consult privacy officer & Unresolved requirement; suspend affected activity \\
-T05 & Academic misconduct: insufficient safeguards; reduced educational value & Mitigate & PO & UTokyo AI policy; misuse testing & Violation; restrict and revise safeguards \\
-T06 & Low adoption: poor usability or value; benefits not realized & Mitigate & PO & Komaba co-design and bilingual pilot & Below target; investigate and improve \\
-T07 & Schedule delay: dependencies or approvals; late milestones & Mitigate & PM & Track procurement, sprint 4 interfaces and fixed semester dates & Forecast miss; recovery plan and escalation \\
-T08 & Budget overrun: underestimated effort or AI costs; funding pressure & Mitigate & PM & Track EUR 150,000 ceiling, provider costs and exchange-rate exposure & Forecast overrun; reprioritize and seek approval \\
-T09 & Scope creep: uncontrolled requests; extra work and delay & Mitigate & PO & Prioritized backlog and change control & Baseline impact; assess and obtain approval \\
+T04 & Regulatory non-compliance: inadequate assessment; redesign or deployment restrictions & Avoid / Mitigate & \acrshort{pm} & Start \acrshort{pia} in sprint 1; consult privacy officer & Unresolved requirement; suspend affected activity \\
+T05 & Academic misconduct: insufficient safeguards; reduced educational value & Mitigate & \acrshort{po} & \acrshort{utokyo} \acrshort{ai} policy; misuse testing & Violation; restrict and revise safeguards \\
+T06 & Low adoption: poor usability or value; benefits not realized & Mitigate & \acrshort{po} & Komaba co-design and bilingual pilot & Below target; investigate and improve \\
+T07 & Schedule delay: dependencies or approvals; late milestones & Mitigate & \acrshort{pm} & Track procurement, sprint 4 interfaces and fixed semester dates & Forecast miss; recovery plan and escalation \\
+T08 & Budget overrun: underestimated effort or \acrshort{ai} costs; funding pressure & Mitigate & \acrshort{pm} & Track \acrshort{eur} 150,000 ceiling, provider costs and exchange-rate exposure & Forecast overrun; reprioritize and seek approval \\
+T09 & Scope creep: uncontrolled requests; extra work and delay & Mitigate & \acrshort{po} & Prioritized backlog and change control & Baseline impact; assess and obtain approval \\
 T10 & Service disruption: infrastructure or provider failure; reduced availability & Mitigate & Technical Lead & Monitoring, fallback and recovery & Outage; notify, restore and offer official alternatives \\
 \end{longtable}
 \begin{table}[htbp]
@@ -46,50 +46,50 @@ T10 & Service disruption: infrastructure or provider failure; reduced availabili
 \begin{tabular}{@{}L{0.06\linewidth}L{0.3\linewidth}L{0.23\linewidth}L{0.34\linewidth}@{}}
 
 \toprule
-\textbf{ID} & \textbf{Opportunity / benefit} & \textbf{Strategy / owner} & \textbf{Action} \\
+\textbf{\acrshort{id}} & \textbf{Opportunity / benefit} & \textbf{Strategy / owner} & \textbf{Action} \\
 \midrule
-O01 & Greater infrastructure reuse; reduced cost and time & Enhance / Technical Lead & Assess reuse with IT; integrate approved services \\
-O02 & Higher adoption; greater educational value & Enhance / PO & Involve students; assess capacity if uptake exceeds target \\
-O03 & Research collaboration; additional expertise & Enhance / Share / PM & Seek partners; agree responsibilities if interest confirmed \\
-O04 & Additional funding; additional resources & Escalate / Sponsor & PM prepares business justification; Steering Committee decides on funding \\
+O01 & Greater infrastructure reuse; reduced cost and time & Enhance / Technical Lead & Assess reuse with \acrshort{it}; integrate approved services \\
+O02 & Higher adoption; greater educational value & Enhance / \acrshort{po} & Involve students; assess capacity if uptake exceeds target \\
+O03 & Research collaboration; additional expertise & Enhance / Share / \acrshort{pm} & Seek partners; agree responsibilities if interest confirmed \\
+O04 & Additional funding; additional resources & Escalate / Sponsor & \acrshort{pm} prepares business justification; Steering Committee decides on funding \\
 \bottomrule
 \end{tabular}
 \par\smallskip{\footnotesize Source: Authors' proposed project plan.}
 \end{table}
-The Risk \& Quality Manager reviews the register with owners each sprint and at relevant milestones; urgent incidents are handled immediately. Responses are included in the backlog, WBS and budget. Escalate beyond delegated authority. All entries are response planned, pending validation; no additional funding is assumed in the baseline.
+The Risk \& Quality Manager reviews the register with owners each sprint and at relevant milestones; urgent incidents are handled immediately. Responses are included in the backlog, \acrshort{wbs} and budget. Escalate beyond delegated authority. All entries are response planned, pending validation; no additional funding is assumed in the baseline.
 
 \section{Performance Monitoring and Control}\label{sec:p4-performance-monitoring}
-Table~\ref{tab:p4-kpis} defines each measure, owner, review frequency and proposed target. SMART metrics are specific, measurable, achievable, relevant and time-bound; targets must be agreed with stakeholders and checked against available resources. Leading indicators anticipate deviations; lagging indicators measure outcomes. Test outcomes can lead launch decisions. Ratios are percentages; zero denominators are not measurable. Variances are direct comparisons, not earned value measures.
+Table~\ref{tab:p4-kpis} defines each measure, owner, review frequency and proposed target. \acrshort{smart} metrics are specific, measurable, achievable, relevant and time-bound; targets must be agreed with stakeholders and checked against available resources. Leading indicators anticipate deviations; lagging indicators measure outcomes. Test outcomes can lead launch decisions. Ratios are percentages; zero denominators are not measurable. Variances are direct comparisons, not earned value measures.
 \label{sec:p4-product-performance-kpis}
 \begin{longtable}{@{}L{0.075\linewidth}L{0.29\linewidth}L{0.12\linewidth}L{0.22\linewidth}L{0.225\linewidth}@{}}
 \caption{Project and product performance indicators}\label{tab:p4-kpis}\\
 \toprule
-\textbf{ID} & \textbf{Indicator / calculation} & \textbf{Type} & \textbf{Proposed target} & \textbf{Owner; source; cadence} \\
+\textbf{\acrshort{id}} & \textbf{Indicator / calculation} & \textbf{Type} & \textbf{Proposed target} & \textbf{Owner; source; cadence} \\
 \midrule\endfirsthead
 \caption[]{Continued from previous page}\\
 \toprule
-ID & Indicator / calculation & Type & Proposed target & Owner; source; cadence \\
+\acrshort{id} & Indicator / calculation & Type & Proposed target & Owner; source; cadence \\
 \midrule\endhead
 \bottomrule
 \multicolumn{5}{@{}l@{}}{\footnotesize Source: Authors' proposed project plan.} \\
 \endlastfoot
-KPI01 & Schedule variance: Actual finish minus planned finish (days) & Lagging & No unapproved delay & PM; schedule; milestone \\
-KPI02 & Cost variance: Actual minus planned cost for the same scope and reporting period & Lagging & Within agreed period tolerance; forecast at most EUR 150,000 & PM; financial records; monthly \\
-KPI03 & Remaining work: Sum of remaining estimates (story points if agreed; otherwise estimated hours, tracked consistently) & Leading & Sprint work fits forecast capacity; release forecast meets milestones & Developers/PO; backlog; sprint \\
+KPI01 & Schedule variance: Actual finish minus planned finish (days) & Lagging & No unapproved delay & \acrshort{pm}; schedule; milestone \\
+KPI02 & Cost variance: Actual minus planned cost for the same scope and reporting period & Lagging & Within agreed period tolerance; forecast at most \acrshort{eur} 150,000 & \acrshort{pm}; financial records; monthly \\
+KPI03 & Remaining work: Sum of remaining estimates (story points if agreed; otherwise estimated hours, tracked consistently) & Leading & Sprint work fits forecast capacity; release forecast meets milestones & Developers/\acrshort{po}; backlog; sprint \\
 KPI04 & Deliverable completion: Accepted mandatory deliverables due to date / mandatory deliverables due to date & Lagging & 100\% mandatory & Quality; acceptance records; milestone \\
 KPI05 & Risk review completion: Completed / scheduled reviews & Leading & 100\% & Risk manager; register; sprint \\
-KPI06 & AI accuracy: Correct / 500 validated questions per language & Leading for launch & At least 90\% in each language; no critical errors on rules or dates & AI Lead; validated tests; increments \\
-KPI07 & Security and compliance: Passed / required checks & Leading for launch & 100\% mandatory & Security/PM; verification; milestones \\
-KPI08 & Integrity safeguards: Passed / required mandatory scenarios & Leading for launch & All mandatory scenarios executed and passed & PO/Quality; tests; increments \\
-KPI09 & Monthly active students / eligible students & Lagging & 35\% by January 2028 (O4) & PO; analytics; monthly \\
-KPI10 & Satisfaction: Mean valid rating on 1--5 scale & Lagging & At least 4.0/5 (O6) & PO; survey; pilot end \\
+KPI06 & \acrshort{ai} accuracy: Correct / 500 validated questions per language & Leading for launch & At least 90\% in each language; no critical errors on rules or dates & \acrshort{ai} Lead; validated tests; increments \\
+KPI07 & Security and compliance: Passed / required checks & Leading for launch & 100\% mandatory & Security/\acrshort{pm}; verification; milestones \\
+KPI08 & Integrity safeguards: Passed / required mandatory scenarios & Leading for launch & All mandatory scenarios executed and passed & \acrshort{po}/Quality; tests; increments \\
+KPI09 & Monthly active students / eligible students & Lagging & 35\% by January 2028 (O4) & \acrshort{po}; analytics; monthly \\
+KPI10 & Satisfaction: Mean valid rating on 1--5 scale & Lagging & At least 4.0/5 (O6) & \acrshort{po}; survey; pilot end \\
 KPI11 & Availability: (Scheduled time minus downtime) / scheduled time & Lagging & 99.5\% or higher & Technical Lead; logs; monthly \\
-KPI12 & Response latency: Responses within 5 seconds / measured responses & Leading for launch & At least 95\% & TL; load tests; release \\
+KPI12 & Response latency: Responses within 5 seconds / measured responses & Leading for launch & At least 95\% & \acrshort{tl}; load tests; release \\
 KPI13 & Repeated inquiries: (Baseline minus current)/baseline & Lagging & 30\% reduction first semester after launch (O5) & Academic affairs; inquiry records; semester \\
-KPI14 & Pilot reach: Enrolled first-year pilot students & Lagging & At least 1,000 by April 2027 (O1) & PO; pilot register; milestone \\
-KPI15 & Privacy gate and major incidents & Leading / lagging & PIA approved before pilot; zero major incidents (O3) & PM / privacy officer; gate and incident logs \\
+KPI14 & Pilot reach: Enrolled first-year pilot students & Lagging & At least 1,000 by April 2027 (O1) & \acrshort{po}; pilot register; milestone \\
+KPI15 & Privacy gate and major incidents & Leading / lagging & \acrshort{pia} approved before pilot; zero major incidents (O3) & \acrshort{pm} / privacy officer; gate and incident logs \\
 \end{longtable}
-A critical factual error is one that could materially mislead a student, such as an incorrect exam date, deadline or official academic requirement. Pilot recruitment targets at least 1,000 Komaba first-year students. Active means at least one core academic activity during a calendar month; the denominator is eligible UTokyo students. Report survey response counts and rates. Compare repeated inquiries with a comparable pre-pilot semester baseline, using consistent categories; the Part 1 inquiry estimates are simulated, not observed. Measure availability monthly over agreed scheduled service time. Test accuracy separately in Japanese and English, and distinguish test results from live performance. Objectives O1--O6 and acceptance thresholds follow Part 1; the EUR 150,000 ceiling follows the latest group instruction. The earlier Part 1 budget and its $\pm10\%$ tolerance require reconciliation; no overspend is authorized here. Post-launch benefits are measured by university operations after December handover, including January 2028 adoption. Compare actuals and forecasts with approved baselines, investigate deviations, assign corrective actions and review their effectiveness. Escalate forecast breaches and unresolved mandatory checks. Table~\ref{tab:p4-thresholds} defines the proposed decision thresholds; numerical tolerances must be agreed before execution.
+A critical factual error is one that could materially mislead a student, such as an incorrect exam date, deadline or official academic requirement. Pilot recruitment targets at least 1,000 Komaba first-year students. Active means at least one core academic activity during a calendar month; the denominator is eligible \acrshort{utokyo} students. Report survey response counts and rates. Compare repeated inquiries with a comparable pre-pilot semester baseline, using consistent categories; the Part 1 inquiry estimates are simulated, not observed. Measure availability monthly over agreed scheduled service time. Test accuracy separately in Japanese and English, and distinguish test results from live performance. Objectives O1--O6 and acceptance thresholds follow Part 1; the \acrshort{eur} 150,000 ceiling follows the latest group instruction. The earlier Part 1 budget and its $\pm10\%$ tolerance require reconciliation; no overspend is authorized here. Post-launch benefits are measured by university operations after December handover, including January 2028 adoption. Compare actuals and forecasts with approved baselines, investigate deviations, assign corrective actions and review their effectiveness. Escalate forecast breaches and unresolved mandatory checks. Table~\ref{tab:p4-thresholds} defines the proposed decision thresholds; numerical tolerances must be agreed before execution.
 \begin{table}[htbp]
 \centering
 \caption{Performance status thresholds and corrective actions}\label{tab:p4-thresholds}
@@ -122,22 +122,22 @@ Activity & Participants & Method / frequency & Owner \\
 \bottomrule
 \multicolumn{4}{@{}l@{}}{\footnotesize Source: Authors' proposed project plan.} \\
 \endlastfoot
-Sponsor meeting & PM, sponsor & Interactive; weekly & PM \\
-Executive report & PM, Steering Committee & Push; monthly and gates & PM \\
-Coordination & PM, management team & Interactive; weekly & PM \\
+Sponsor meeting & \acrshort{pm}, sponsor & Interactive; weekly & \acrshort{pm} \\
+Executive report & \acrshort{pm}, Steering Committee & Push; monthly and gates & \acrshort{pm} \\
+Coordination & \acrshort{pm}, management team & Interactive; weekly & \acrshort{pm} \\
 Daily Scrum & Developers & Interactive; daily & Developers \\
 Sprint events & Scrum Team; student representatives and pilot students at review & Interactive; each sprint & Scrum Master (facilitation) \\
-Risk review & Risk manager, owners, PM & Interactive; each sprint & RQ \\
-Registers and dashboard & Authorized stakeholders & Pull; continuously updated & PM / RQ \\
-Integration review & Technical Lead, IT & Interactive; each sprint & TL \\
-Privacy review & PM, Security Lead, privacy officer & Interactive; each sprint and changes & PM \\
-Academic review & PO, academic affairs, Komaba & Interactive; each sprint & PO \\
-Faculty newsletter & Faculty & Push; monthly & PO \\
-Student feedback & PO, students & Interactive; pilot & PO \\
+Risk review & Risk manager, owners, \acrshort{pm} & Interactive; each sprint & \acrshort{rq} \\
+Registers and dashboard & Authorized stakeholders & Pull; continuously updated & \acrshort{pm} / \acrshort{rq} \\
+Integration review & Technical Lead, \acrshort{it} & Interactive; each sprint & \acrshort{tl} \\
+Privacy review & \acrshort{pm}, Security Lead, privacy officer & Interactive; each sprint and changes & \acrshort{pm} \\
+Academic review & \acrshort{po}, academic affairs, Komaba & Interactive; each sprint & \acrshort{po} \\
+Faculty newsletter & Faculty & Push; monthly & \acrshort{po} \\
+Student feedback & \acrshort{po}, students & Interactive; pilot & \acrshort{po} \\
 Incident notification & Authorized incident roles & Push; immediately as required & Security Lead \\
-Change and launch approval & PM, authorized authority & Interactive; as required & PM \\
+Change and launch approval & \acrshort{pm}, authorized authority & Interactive; as required & \acrshort{pm} \\
 \end{longtable}
-The Scrum Master establishes Scrum, coaches self-management, helps remove impediments and ensures effective Scrum events; the PO owns backlog ordering and Developers own the Sprint Backlog and delivery. The Scrum Master does not approve scope, budget or gates. Strategic governance authorizes funding and major changes; project governance coordinates baseline, risks and performance; operational delivery is self-managed by the Scrum Team within approved constraints. IT, privacy officer, faculty and students provide specialist support. Roles represent functions, not necessarily separate staff positions. The AI Lead maps to the AI engineering function, the Security Lead to the security/operations function, and the Planning function to project planning; confirm assignments against the resource plan.
+The Scrum Master establishes Scrum, coaches self-management, helps remove impediments and ensures effective Scrum events; the \acrshort{po} owns backlog ordering and Developers own the Sprint Backlog and delivery. The Scrum Master does not approve scope, budget or gates. Strategic governance authorizes funding and major changes; project governance coordinates baseline, risks and performance; operational delivery is self-managed by the Scrum Team within approved constraints. \acrshort{it}, privacy officer, faculty and students provide specialist support. Roles represent functions, not necessarily separate staff positions. The \acrshort{ai} Lead maps to the \acrshort{ai} engineering function, the Security Lead to the security/operations function, and the Planning function to project planning; confirm assignments against the resource plan.
 
 Figure~\ref{fig:p4-governance} illustrates the proposed escalation and reporting path; specialist advice supports decisions at each level.
 \begin{figure}[htbp]
@@ -146,16 +146,16 @@ Figure~\ref{fig:p4-governance} illustrates the proposed escalation and reporting
 \begin{tabular}{c}
 \fbox{\parbox{0.64\linewidth}{\centering\textbf{Strategic governance}\\Steering Committee chaired by Sponsor: major decisions}}\\[2pt]
 $\updownarrow$\\[2pt]
-\fbox{\parbox{0.64\linewidth}{\centering\textbf{Project governance}\\PM, PO, Planning, Risk \& Quality: coordination}}\\[2pt]
+\fbox{\parbox{0.64\linewidth}{\centering\textbf{Project governance}\\\acrshort{pm}, \acrshort{po}, Planning, Risk \& Quality: coordination}}\\[2pt]
 $\updownarrow$\\[2pt]
-\fbox{\parbox{0.64\linewidth}{\centering\textbf{Operational delivery}\\PO, Scrum Master, Developers: delivery and verification}}\\
+\fbox{\parbox{0.64\linewidth}{\centering\textbf{Operational delivery}\\\acrshort{po}, Scrum Master, Developers: delivery and verification}}\\
 \end{tabular}
 \caption{Proposed governance and escalation structure}\label{fig:p4-governance}
 \par\smallskip{\footnotesize Source: Authors' proposed project plan.}
 \end{figure}
-Table~\ref{tab:p4-raci} allocates decision and delivery responsibilities. R = responsible, A = accountable, C = consulted, I = informed. SC = Steering Committee, SM = Scrum Master, SP = sponsor, PL = planning function, RQ = Risk \& Quality, TL = Technical Lead. Sponsor authority is subject to institutional delegation.
+Table~\ref{tab:p4-raci} allocates decision and delivery responsibilities. R = responsible, A = accountable, C = consulted, I = informed. \acrshort{sc} = Steering Committee, \acrshort{sm} = Scrum Master, \acrshort{sp} = sponsor, \acrshort{pl} = planning function, \acrshort{rq} = Risk \& Quality, \acrshort{tl} = Technical Lead. Sponsor authority is subject to institutional delegation.
 \begin{longtable}{@{}L{0.34\linewidth}L{0.13\linewidth}L{0.19\linewidth}L{0.26\linewidth}@{}}
-\caption{Responsibility assignment matrix (RACI)}\label{tab:p4-raci}\\
+\caption{Responsibility assignment matrix (\acrshort{raci})}\label{tab:p4-raci}\\
 \toprule
 \textbf{Activity} & \textbf{A} & \textbf{R} & \textbf{C / I} \\
 \midrule\endfirsthead
@@ -166,33 +166,33 @@ Activity & A & R & C / I \\
 \bottomrule
 \multicolumn{4}{@{}l@{}}{\footnotesize Source: Authors' proposed project plan.} \\
 \endlastfoot
-Execution approval & SC & PM & PO, PL, RQ (C) \\
-Scope baseline management & PM & PO & PL, RQ, TL (C) \\
-Schedule and budget & PM & PL & SP (I) \\
-Backlog & PO & PO & Developers (C) \\
-Scrum effectiveness & SM & SM & PO, Developers (C) \\
-Risk and quality & PM & RQ, TL & privacy officer as relevant (C) \\
-Integration & TL & TL & University IT (C) \\
-Privacy coordination & PM & TL & privacy officer (C) \\
-Major scope / budget changes & SC & PM & PO, PL, RQ (C) \\
-Launch readiness & PM & RQ, TL & Faculty, IT, privacy officer (C) \\
-Launch authorization & SC* & PM & Relevant authorities (C) \\
+Execution approval & \acrshort{sc} & \acrshort{pm} & \acrshort{po}, \acrshort{pl}, \acrshort{rq} (C) \\
+Scope baseline management & \acrshort{pm} & \acrshort{po} & \acrshort{pl}, \acrshort{rq}, \acrshort{tl} (C) \\
+Schedule and budget & \acrshort{pm} & \acrshort{pl} & \acrshort{sp} (I) \\
+Backlog & \acrshort{po} & \acrshort{po} & Developers (C) \\
+Scrum effectiveness & \acrshort{sm} & \acrshort{sm} & \acrshort{po}, Developers (C) \\
+Risk and quality & \acrshort{pm} & \acrshort{rq}, \acrshort{tl} & privacy officer as relevant (C) \\
+Integration & \acrshort{tl} & \acrshort{tl} & University \acrshort{it} (C) \\
+Privacy coordination & \acrshort{pm} & \acrshort{tl} & privacy officer (C) \\
+Major scope / budget changes & \acrshort{sc} & \acrshort{pm} & \acrshort{po}, \acrshort{pl}, \acrshort{rq} (C) \\
+Launch readiness & \acrshort{pm} & \acrshort{rq}, \acrshort{tl} & Faculty, \acrshort{it}, privacy officer (C) \\
+Launch authorization & \acrshort{sc}* & \acrshort{pm} & Relevant authorities (C) \\
 \end{longtable}
-* Or the designated university authority. Project accountability does not transfer statutory controller responsibilities to the PM or privacy officer.
-Resolve operational issues within delegated authority; escalate cross-workstream or baseline issues to the PM, and major funding or scope decisions to strategic governance. Urgent security incidents follow dedicated procedures without waiting for ordinary escalation. Maintain Risk Register, KPI Register, Issue Log, Change Log, Decision Log, Defect Register, Product Backlog and privacy and AI verification records in a controlled repository. Status reports summarize progress, forecasts, quality, risks, corrective actions and decisions required.
+* Or the designated university authority. Project accountability does not transfer statutory controller responsibilities to the \acrshort{pm} or privacy officer.
+Resolve operational issues within delegated authority; escalate cross-workstream or baseline issues to the \acrshort{pm}, and major funding or scope decisions to strategic governance. Urgent security incidents follow dedicated procedures without waiting for ordinary escalation. Maintain Risk Register, \acrshort{kpi} Register, Issue Log, Change Log, Decision Log, Defect Register, Product Backlog and privacy and \acrshort{ai} verification records in a controlled repository. Status reports summarize progress, forecasts, quality, risks, corrective actions and decisions required.
 
-\section{Data Protection and Responsible AI}\label{sec:p4-data-protection-responsible-ai}
-These project-specific considerations complement the risk and quality management plan. They address the use of AI in a university environment rather than constitute a separate legal audit.
-\subsection{Data protection (APPI and GDPR)}
-Japan's Act on the Protection of Personal Information (APPI) is the primary privacy framework for this UTokyo project \citep{appi}. GDPR is considered where its territorial scope applies \citep{gdpr2016}. The assistant may process student identifiers, course schedules, learning preferences and chat history. The project must establish why each category is needed, identify an appropriate lawful basis, explain its use to students and restrict access. Retention periods and provider arrangements should be reviewed with the university's privacy officer. Grades and other unnecessary personal information are excluded from the proposed default data collection.
-\subsection{Responsible AI}
-AI-generated answers can be inaccurate even when they appear convincing. The assistant should use verified university sources, indicate uncertainty and direct students to official information when necessary \citep{nist2024}. It should support learning through explanations and practice rather than facilitate academic misconduct. Students should know they are interacting with AI, and academic staff should retain authority over official academic decisions \citep{unesco2023}.
+\section{Data Protection and Responsible \acrshort{ai}}\label{sec:p4-data-protection-responsible-ai}
+These project-specific considerations complement the risk and quality management plan. They address the use of \acrshort{ai} in a university environment rather than constitute a separate legal audit.
+\subsection{Data protection (\acrshort{appi} and \acrshort{gdpr})}
+Japan's Act on the Protection of Personal Information (\acrshort{appi}) is the primary privacy framework for this \acrshort{utokyo} project \citep{appi}. \acrshort{gdpr} is considered where its territorial scope applies \citep{gdpr2016}. The assistant may process student identifiers, course schedules, learning preferences and chat history. The project must establish why each category is needed, identify an appropriate lawful basis, explain its use to students and restrict access. Retention periods and provider arrangements should be reviewed with the university's privacy officer. Grades and other unnecessary personal information are excluded from the proposed default data collection.
+\subsection{Responsible \acrshort{ai}}
+\acrshort{ai}-generated answers can be inaccurate even when they appear convincing. The assistant should use verified university sources, indicate uncertainty and direct students to official information when necessary \citep{nist2024}. It should support learning through explanations and practice rather than facilitate academic misconduct. Students should know they are interacting with \acrshort{ai}, and academic staff should retain authority over official academic decisions \citep{unesco2023}.
 \subsection{Regulatory considerations}
-Follow UTokyo policy on AI tools and applicable Japanese requirements. Hosting is in Japan; providers must not train on university data. The Privacy Impact Assessment (PIA) starts in sprint 1 and must be approved before the pilot; real student data must not be used before privacy authorization. No final legal compliance is claimed at kick-off.
+Follow \acrshort{utokyo} policy on \acrshort{ai} tools and applicable Japanese requirements. Hosting is in Japan; providers must not train on university data. The Privacy Impact Assessment (\acrshort{pia}) starts in sprint 1 and must be approved before the pilot; real student data must not be used before privacy authorization. No final legal compliance is claimed at kick-off.
 \subsection{Planned protection measures}
 Table~\ref{tab:p4-protection} translates these considerations into practical actions and verification tasks for execution.
 \begin{longtable}{@{}L{0.20\linewidth}L{0.34\linewidth}L{0.19\linewidth}L{0.19\linewidth}@{}}
-\caption{Planned data protection and responsible AI measures}\label{tab:p4-protection}\\
+\caption{Planned data protection and responsible \acrshort{ai} measures}\label{tab:p4-protection}\\
 \toprule
 \textbf{Area} & \textbf{Planned action} & \textbf{Owner} & \textbf{Verification} \\
 \midrule\endfirsthead
@@ -202,13 +202,13 @@ Table~\ref{tab:p4-protection} translates these considerations into practical act
 \bottomrule
 \multicolumn{4}{@{}l@{}}{\footnotesize Source: Authors' proposed project plan.} \\
 \endlastfoot
-Data privacy & Minimize data, define lawful basis and retention, explain use & PM / privacy officer & Data inventory and approved PIA \\
+Data privacy & Minimize data, define lawful basis and retention, explain use & \acrshort{pm} / privacy officer & Data inventory and approved \acrshort{pia} \\
 Security & Restrict access, protect storage and prepare incident procedures & Security Lead & Access tests and incident procedure \\
-AI transparency & Disclose AI interaction and assess intended use & PM / PO & Disclosure and intended-use review \\
-AI reliability & Verify sources, test answers and enable error reporting & AI Lead & Factual evaluation results \\
-Academic integrity & Apply university policy, misuse safeguards and human oversight & PO / faculty & Misuse tests and faculty review \\
+\acrshort{ai} transparency & Disclose \acrshort{ai} interaction and assess intended use & \acrshort{pm} / \acrshort{po} & Disclosure and intended-use review \\
+\acrshort{ai} reliability & Verify sources, test answers and enable error reporting & \acrshort{ai} Lead & Factual evaluation results \\
+Academic integrity & Apply university policy, misuse safeguards and human oversight & \acrshort{po} / faculty & Misuse tests and faculty review \\
 \end{longtable}
-The PM coordinates these activities with IT, the privacy officer and academic staff. Evidence feeds KPI06--KPI08 and launch criteria AC03, AC05--AC08. These measures are proposed, not yet verified.
+The \acrshort{pm} coordinates these activities with \acrshort{it}, the privacy officer and academic staff. Evidence feeds KPI06--KPI08 and launch criteria AC03, AC05--AC08. These measures are proposed, not yet verified.
 
 \section{Quality Assurance and Product Validation}\label{sec:p4-quality-assurance}
 Quality assurance establishes preventive processes; quality control verifies actual outputs. Quality activities are integrated into Scrum increments and the project schedule, using inspection and adaptation \citep{schwaber2020}.
@@ -225,17 +225,17 @@ Test area & Verification & Responsible function \\
 \bottomrule
 \multicolumn{3}{@{}l@{}}{\footnotesize Source: Authors' proposed project plan.} \\
 \endlastfoot
-Functional & Unit and functional tests against story criteria & Developers / QA \\
-Integration & Authorized API, SSO and failure scenarios & Technical Lead / IT \\
-AI reliability & 500 validated questions per language; latency and critical errors & AI Lead / faculty \\
-Security and privacy & Access, vulnerabilities, retention and applicable controls & Security Lead / PM \\
-Academic integrity & Mandatory misuse scenarios & PO / faculty / QA \\
-Usability and accessibility & Representative tasks; WCAG 2.1 AA review & UX / QA / students \\
+Functional & Unit and functional tests against story criteria & Developers / \acrshort{qa} \\
+Integration & Authorized \acrshort{api}, \acrshort{sso} and failure scenarios & Technical Lead / \acrshort{it} \\
+\acrshort{ai} reliability & 500 validated questions per language; latency and critical errors & \acrshort{ai} Lead / faculty \\
+Security and privacy & Access, vulnerabilities, retention and applicable controls & Security Lead / \acrshort{pm} \\
+Academic integrity & Mandatory misuse scenarios & \acrshort{po} / faculty / \acrshort{qa} \\
+Usability and accessibility & Representative tasks; \acrshort{wcag} 2.1 AA review & \acrshort{ux} / \acrshort{qa} / students \\
 Operational recovery & Outage, fallback, recovery and monitoring & Technical Lead \\
-User acceptance & Agreed MVP and release requirements & PO / authorized users \\
+User acceptance & Agreed \acrshort{mvp} and release requirements & \acrshort{po} / authorized users \\
 \end{longtable}
 \paragraph{Definition of Done} An increment is Done when implementation and applicable acceptance criteria are met, tests and code review are completed, applicable security and privacy checks pass, documentation is updated, and no unresolved defect violates the Definition of Done. Story acceptance criteria, increment Definition of Done and release acceptance criteria are distinct. Sprint Reviews inspect increments and collect feedback; Retrospectives improve the process.
-\paragraph{Pilot and user acceptance testing} A pilot of at least 1,000 first-year students at Komaba is planned from April through July 2027, using a stable approved increment. Complete internal testing, obtain pilot authorization and satisfy applicable privacy and security prerequisites before using personal data. Collect usage, satisfaction, academic feedback, defects and UAT evidence. The recruitment target follows objective O1; it is not a statistically justified representative sample. Evaluate applicable quality and pilot KPIs, correct defects and retest before final acceptance. Enhancements not included in the pilot require separate verification before release.
+\paragraph{Pilot and user acceptance testing} A pilot of at least 1,000 first-year students at Komaba is planned from April through July 2027, using a stable approved increment. Complete internal testing, obtain pilot authorization and satisfy applicable privacy and security prerequisites before using personal data. Collect usage, satisfaction, academic feedback, defects and \acrshort{uat} evidence. The recruitment target follows objective O1; it is not a statistically justified representative sample. Evaluate applicable quality and pilot \acrshortpl{kpi}, correct defects and retest before final acceptance. Enhancements not included in the pilot require separate verification before release.
 
 \section{Execution and Launch Readiness}\label{sec:p4-launch-readiness}
 The two remaining decision gates (G2 and G3) distinguish authorization to begin execution from authorization to deploy the product. The kick-off meeting concerns the first gate, not completed product acceptance.
@@ -250,35 +250,35 @@ Figure~\ref{fig:p4-gates} separates the two approvals. Execution approval does n
 \caption{Proposed execution and launch decision gates}\label{fig:p4-gates}
 \par\smallskip{\footnotesize Source: Authors' proposed project plan.}
 \end{figure}
-\paragraph{G2: Execution approval} Confirm objectives, stakeholders, scope, MVP, prioritized backlog, Scrum approach, WBS, schedule, resources, budget, risk register, KPI register, governance, preliminary compliance assessment and quality plan. Check consistency across scope, backlog, WBS and budget, and allocate risk and compliance work. The detailed roadmap and milestone dates are maintained in the group Project Planning section; execution is January--September 2027, with first sprint on 11 January, MVP in April, G3 on 10 September, launch on 1 October and closure in December. Approval remains pending group consolidation.
+\paragraph{G2: Execution approval} Confirm objectives, stakeholders, scope, \acrshort{mvp}, prioritized backlog, Scrum approach, \acrshort{wbs}, schedule, resources, budget, risk register, \acrshort{kpi} register, governance, preliminary compliance assessment and quality plan. Check consistency across scope, backlog, \acrshort{wbs} and budget, and allocate risk and compliance work. The detailed roadmap and milestone dates are maintained in the group Project Planning section; execution is January--September 2027, with first sprint on 11 January, \acrshort{mvp} in April, G3 on 10 September, launch on 1 October and closure in December. Approval remains pending group consolidation.
 \paragraph{G3: Product launch acceptance} Table~\ref{tab:p4-acceptance} lists the proposed release conditions and required evidence.
 \begin{longtable}{@{}L{0.09\linewidth}L{0.37\linewidth}L{0.25\linewidth}L{0.2\linewidth}@{}}
 \caption{Product launch acceptance criteria and evidence}\label{tab:p4-acceptance}\\
 \toprule
-\textbf{ID} & \textbf{Acceptance criterion} & \textbf{Evidence} & \textbf{Traceability} \\
+\textbf{\acrshort{id}} & \textbf{Acceptance criterion} & \textbf{Evidence} & \textbf{Traceability} \\
 \midrule\endfirsthead
 \caption[]{Continued from previous page}\\
 \toprule
-ID & Acceptance criterion & Evidence & Traceability \\
+\acrshort{id} & Acceptance criterion & Evidence & Traceability \\
 \midrule\endhead
 \bottomrule
 \multicolumn{4}{@{}l@{}}{\footnotesize Source: Authors' proposed project plan.} \\
 \endlastfoot
 AC01 & Mandatory release scope accepted & Acceptance records & T09 / KPI04 \\
 AC02 & Required integrations verified & Integration tests & T02 / KPI04 (indirect) \\
-AC03 & At least 90\% correct on 500 questions per language; no critical errors on rules or dates & AI evaluation & T01 / KPI06 \\
+AC03 & At least 90\% correct on 500 questions per language; no critical errors on rules or dates & \acrshort{ai} evaluation & T01 / KPI06 \\
 AC04 & No launch-blocking defects; 95\% responses within 5 seconds & Defect register & Quality review \\
 AC05 & No open critical or high security findings & Security tests & T03 / KPI07 \\
-AC06 & PIA approved before pilot; APPI and applicable GDPR checks passed & Compliance evidence & T04 / KPI07 \\
-AC07 & UTokyo AI policy and provider restrictions verified & Classification and verification & T04 / KPI07 \\
+AC06 & \acrshort{pia} approved before pilot; \acrshort{appi} and applicable \acrshort{gdpr} checks passed & Compliance evidence & T04 / KPI07 \\
+AC07 & \acrshort{utokyo} \acrshort{ai} policy and provider restrictions verified & Classification and verification & T04 / KPI07 \\
 AC08 & Mandatory integrity scenarios passed & Misuse tests & T05 / KPI08 \\
-AC09 & Usability and WCAG 2.1 AA criteria met & UAT and accessibility review & T06 / usability and accessibility tests \\
+AC09 & Usability and \acrshort{wcag} 2.1 AA criteria met & \acrshort{uat} and accessibility review & T06 / usability and accessibility tests \\
 AC10 & Komaba pilot evaluated; mean satisfaction at least 4.0/5; deviations corrected and retested & Pilot report and decision record & T06 / KPI10,14 \\
 AC11 & Operational readiness; at least 99.5\% availability & Recovery, monitoring, handover & T10 / KPI11 \\
 AC12 & Steering Committee G3 approval and formal sponsor acceptance & Decision records & Governance \\
 \end{longtable}
 \paragraph{Decision framework} Go: applicable mandatory conditions are met and the authorized authority approves. Conditional Go: only explicitly permitted activities proceed with documented conditions, owners and deadlines; no legal or mandatory security prerequisite may be waived. No-Go: unresolved blocking conditions prevent the affected activity. Schedule or cost deviation requires governance review but is not automatically a launch blocker.
-\paragraph{Operational handover} Assign service ownership, support, monitoring, incident response, maintenance, AI knowledge updates, privacy requests, infrastructure and ongoing cost responsibilities. Provide technical and user documentation and verify recovery procedures. Long-term operating costs require separate confirmation.
-\paragraph{Kick-off recommendation} Recommend conditional G2 approval only after Parts 2 and 3 confirm the MVP, sprint capacity, procurement and a feasible EUR 150,000 total budget. Prioritize bilingual accuracy, read-only integration and privacy approval over optional enhancements. If the forecast exceeds the ceiling, escalate and reprioritize without waiving mandatory quality or privacy conditions. Assign post-closure benefit monitoring to academic affairs and IT, with the sponsor reviewing January 2028 outcomes. Final product launch remains subject to successful testing, compliance assessment, pilot evaluation and formal institutional acceptance. No actual performance or compliance results are claimed at this planning stage.
+\paragraph{Operational handover} Assign service ownership, support, monitoring, incident response, maintenance, \acrshort{ai} knowledge updates, privacy requests, infrastructure and ongoing cost responsibilities. Provide technical and user documentation and verify recovery procedures. Long-term operating costs require separate confirmation.
+\paragraph{Kick-off recommendation} Recommend conditional G2 approval only after Parts 2 and 3 confirm the \acrshort{mvp}, sprint capacity, procurement and a feasible \acrshort{eur} 150,000 total budget. Prioritize bilingual accuracy, read-only integration and privacy approval over optional enhancements. If the forecast exceeds the ceiling, escalate and reprioritize without waiving mandatory quality or privacy conditions. Assign post-closure benefit monitoring to academic affairs and \acrshort{it}, with the sponsor reviewing January 2028 outcomes. Final product launch remains subject to successful testing, compliance assessment, pilot evaluation and formal institutional acceptance. No actual performance or compliance results are claimed at this planning stage.
 
 \setlength{\tabcolsep}{6pt}% restore default

@@ -9,6 +9,14 @@
 \usepackage{lmodern}
 \usepackage{microtype}
 
+%------------------------------- Number and formatting --------------------
+\usepackage{siunitx}
+\sisetup{
+  group-separator = {,},
+  group-minimum-digits = 3
+}
+
+
 %------------------------------- Page layout ------------------------------
 \usepackage[a4paper,top=2.5cm,bottom=2.5cm,left=2.7cm,right=2.3cm,headheight=14pt]{geometry}
 \usepackage{setspace}
@@ -72,7 +80,20 @@
 \newcommand{\chapterauthor}[2]{%
   \vspace*{-10pt}{\itshape Written by #1, #2}\par\vspace{10pt}}
 
-%------------------------------- Hyperlinks (load last) -------------------
+%------------------------------- Hyperlinks (before glossaries) -------------------
 \renewcommand{\bibname}{References}
 
 \usepackage[hidelinks]{hyperref}
+
+%------------------------------- Abbreviation -----------------------------
+
+\usepackage[acronym,toc,nonumberlist]{glossaries}
+\makenoidxglossaries
+\input{acronyms}
+
+% Short forms are safe in PDF bookmarks as well as headings.
+\pdfstringdefDisableCommands{%
+  \def\acrshort#1{\glsentryshort{#1}}%
+  \def\acrshortpl#1{\glsentryshortpl{#1}}%
+}
+
