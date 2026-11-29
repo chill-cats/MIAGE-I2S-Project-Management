@@ -1,0 +1,323 @@
+%==========================================================================
+%  Chapter 2 - Part 1: Project Initiation and Stakeholder Management
+%  Author: Bach (Project Manager)
+%  Labels in this file use the prefix "p1-" (e.g. tab:p1-obj).
+%==========================================================================
+\chapter{Part 1: Project Initiation and Stakeholder Management}\label{ch:part1}
+\chapterauthor{Bach}{Project Manager}
+
+\begin{quote}\small
+\textbf{Summary.} This report sets out the initiation baseline for an AI Academic Assistant at
+the University of Tokyo (UTokyo). It explains why the project is needed, states its objectives
+and expected value, identifies the stakeholders and the ones that matter most, and defines the
+project's scope and life cycle. Institutional facts about UTokyo come from published sources.
+Operational figures (inquiry volumes, budget, dates) and the stakeholder interviews are
+simulated for this case and are listed as assumptions in Table~\ref{tab:p1-assump}. The report ends
+by asking the Steering Committee to authorise the Execution phase.
+\end{quote}
+
+\section{Introduction}
+
+Initiation is the stage where a project is justified, its objectives are agreed and its
+boundaries are drawn before significant resources are committed \citep{pmi2021}. In this case,
+UTokyo's executive board has asked for an AI-powered academic assistant, available on web and
+mobile, that helps students with study planning, exam preparation, course information, deadlines
+and learning resources. The assistant must connect to the university's existing systems and
+comply with personal data protection law. The product backlog (Part~2), the schedule and budget
+(Part~3) and the risk plan (Part~4) all build on the baseline set out here.
+
+%==========================================================================
+\section{Project Context}
+
+\subsection{The University of Tokyo}
+
+UTokyo had 28{,}918 students on 1 May 2025, including 4{,}454 international students, and
+3{,}970 full-time academic staff \citep{niad2025}. Teaching is spread over three main campuses
+(Hongo, Komaba and Kashiwa). About 3{,}000 undergraduates enter each year, and all of them spend
+their first two years in the Junior Division of the College of Arts and Sciences at Komaba. In
+the second year, students apply for their later specialisation through the
+\emph{Late Specialization} process, in which grades decide who gets into the most popular
+departments. Students sign in with a single UTokyo Account. They register for courses and check
+grades in UTAS, the academic affairs system, and they follow courses in UTOL, the learning
+management system \citep{utelecon2025}.
+
+\subsection{Challenges for students}
+
+Information that students need is spread across UTAS, UTOL, faculty and department websites,
+campus notice boards and e-mail. Rules and deadlines differ between faculties and between the
+Junior and Senior Divisions, and much of it is published in Japanese first. Two groups are
+affected most. First-year students at Komaba must plan their courses with the Late Specialization
+decision in mind, often with little personal advice, and the first year is when early academic
+integration is closely linked to later success \citep{tinto1993}. International students, more than
+one in seven of the student body, depend on English information that is not always complete
+or up to date.
+
+Many students also use public generative AI tools for these questions. These tools are
+not connected to official university information and can give plausible but wrong answers
+\citep{ji2023}. They also raise privacy and academic-integrity concerns \citep{kasneci2023,
+unesco2023}. UTokyo's own policy does not ban AI tools, but it requires that reports be
+students' own work \citep{utokyo2023}.
+
+\subsection{Challenges for the university}
+
+For this case we assume that faculty academic affairs offices and student support services
+receive about 60{,}000 e-mails, counter visits and calls a year, and that around 60\% of them
+are repeated questions about dates, procedures and documents. Student data sit in separate
+systems and are not used to offer timely support. Any new service must comply with Japan's Act
+on the Protection of Personal Information \citep{appi}. Because UTokyo also handles data of
+students and applicants in the European Union, the GDPR applies to part of its processing
+\citep{gdpr2016}. National guidance asks universities to use generative AI in teaching in a
+considered and transparent way \citep{mext2023}.
+
+\subsection{Evidence that the approach can work}
+
+Systematic reviews find that educational chatbots are used mainly for administrative questions,
+learning support and feedback, and that they improve engagement when built around clear use
+cases \citep{wollny2021, okonkwo2021}. At Georgia State University, a text-message assistant
+that answered enrolment questions raised on-time enrolment by 3.3 percentage points in a
+randomised trial \citep{page2017}.
+
+In short, UTokyo students have no single, reliable and bilingual source of personalised
+academic support, and the university cannot provide one at scale with its current tools.
+
+%==========================================================================
+\section{Objectives and Business Value}
+
+The main objective is to launch, by the start of the A Semester in October 2027, a secure
+AI Academic Assistant on web and mobile, in Japanese and English, integrated with UTokyo
+systems and compliant with personal data protection law, within the approved budget.
+Table~\ref{tab:p1-obj} breaks this down. Objectives O1 to O3 measure delivery; O4 to O6 measure
+the product's effect after launch. Part~4 turns them into monitoring indicators.
+
+\begin{table}[H]
+\centering\small
+\caption[Specific objectives (SMART)]{Specific objectives (SMART).}\label{tab:p1-obj}
+\begin{tabularx}{\linewidth}{@{}lY@{}}
+\toprule
+ID & Objective \\
+\midrule
+O1 & Release a minimum viable product (MVP) to a pilot of at least 1{,}000 first-year students at Komaba by the start of the S Semester in April 2027. \\
+O2 & Make the assistant available to all students by 1 October 2027, within $\pm$10\% of the approved budget. \\
+O3 & Complete a Privacy Impact Assessment (PIA) approved by the university's privacy officer before the pilot, with no major data incident during the project. \\
+O4 & Reach 35\% monthly active users (about 10{,}000 students) by January 2028. \\
+O5 & Reduce repeated inquiries to academic affairs offices by 30\% in the first semester after launch. \\
+O6 & Achieve average user satisfaction of at least 4.0 out of 5, and at least 90\% correct answers in both languages on a validated test set. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption[Expected benefits by beneficiary group]{Expected benefits by beneficiary group (planning estimates, to be measured against a pre-pilot baseline).}\label{tab:p1-value}
+\begin{tabularx}{\linewidth}{@{}L{2.6cm}YL{4.0cm}@{}}
+\toprule
+Group & Main benefits & Indicative value \\
+\midrule
+Students & One place for course information and deadlines; help planning courses before Late Specialization; revision plans; answers in Japanese and English at any hour & Fewer missed deadlines; about 2 hours a week saved \\
+Faculty members & Fewer routine e-mails about logistics; anonymised view of topics students find difficult & About 1 hour a week saved in exam periods \\
+Administrative staff & Frequent questions answered automatically, especially at course registration and exam time & About 18{,}000 inquiries a year avoided \\
+University & Better support for first-year and international students; a governed alternative to public AI tools; a reusable platform for digital services & Progress on internationalisation and digital education goals \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+%==========================================================================
+\section{Stakeholders}
+
+\subsection{Identification}
+
+Following \citet{freeman1984}, a stakeholder is any group or individual who can affect or is
+affected by the project. Stakeholders were identified from UTokyo's organisation, the systems
+the assistant will touch and discussions with the sponsor. Table~\ref{tab:p1-reg} gives the
+register. Influence and interest are rated high (H), medium (M) or low (L), following the
+power--interest grid of \citet{mendelow1991}.
+
+\begin{table}[H]
+\centering\small
+\caption[Stakeholder register]{Stakeholder register.}\label{tab:p1-reg}
+\begin{tabularx}{\linewidth}{@{}lL{4.1cm}YC{0.8cm}C{0.8cm}@{}}
+\toprule
+ID & Stakeholder & Role and main expectation & Infl. & Int. \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Internal}} \\
+I1 & President and Board of Executives & Fund the initiative; expect better student support & H & M \\
+I2 & Executive Vice President for Education & Project sponsor; chairs the Steering Committee & H & H \\
+I3 & Steering Committee & Approves scope, budget and phase gates & H & H \\
+I4 & Students (undergraduate, graduate, international) & End users; want fast, accurate and private help & M & H \\
+I5 & Student representatives & Komaba student self-government and graduate student representatives; support design and adoption & M & H \\
+I6 & Faculty members & Own course content; concerned about academic integrity & M & M \\
+I7 & College of Arts and Sciences (Komaba) & Hosts the pilot; owns Junior Division and Late Specialization rules & H & H \\
+I8 & Academic affairs offices & Own rules, calendars and official answers & M & H \\
+I9 & Information Technology Center and Information Systems Dept. & UTokyo Account, UTAS, UTOL integration, security & H & H \\
+I10 & Privacy officer and Legal Affairs & APPI and GDPR compliance, PIA, vendor contracts & H & M \\
+I11 & Library, counselling and disability support & Resources, referrals and accessibility & L & M \\
+I12 & Public relations, finance and procurement & Launch campaign; budget control; tendering & L & L \\
+\multicolumn{5}{@{}l}{\textit{External}} \\
+E1 & AI model and cloud providers & Supply the language model and hosting in Japan & M & M \\
+E2 & Personal Information Protection Commission; MEXT & Regulation and national guidance & H & L \\
+E3 & Parents and guardians & Indirect beneficiaries; concern for privacy & L & L \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{D.A.N.C.E analysis}
+
+To decide which stakeholders need the closest attention, we applied the D.A.N.C.E framework
+from the course. Each candidate was scored from
+1 to 5 on Decisions (power to decide or veto), Authority (formal and informal influence), Need
+(how much the project needs them and they need the project), Connections (ability to mobilise
+others) and Energy (strength of their engagement, positive or negative). A stakeholder is
+treated as key when the total reaches 18 or when the Decisions score is 5.
+
+\begin{table}[H]
+\centering\small
+\caption[D.A.N.C.E scores and engagement approach]{D.A.N.C.E scores and engagement approach.}\label{tab:p1-dance}
+\begin{tabularx}{\linewidth}{@{}L{3.9cm}ccccccY@{}}
+\toprule
+Stakeholder & D & A & N & C & E & Total & Engagement approach \\
+\midrule
+Sponsor (I2)                  & 5 & 5 & 5 & 5 & 5 & 25 & Weekly meeting; owns gate decisions \\
+Steering Committee (I3)       & 5 & 5 & 4 & 4 & 3 & 21 & Monthly review of progress and decisions \\
+College of Arts and Sciences (I7) & 4 & 4 & 5 & 4 & 4 & 21 & Hosts the pilot; validates Late Specialization content \\
+Student representatives (I5)  & 3 & 3 & 5 & 5 & 5 & 21 & Co-design workshops; attend sprint reviews \\
+IT Center and Systems (I9)    & 4 & 4 & 5 & 4 & 3 & 20 & IT architect works inside the Scrum team \\
+Privacy and Legal (I10)       & 5 & 4 & 5 & 3 & 2 & 19 & Involved from the first sprint; approves the PIA \\
+Academic affairs offices (I8) & 3 & 3 & 5 & 4 & 4 & 19 & Validate official content \\
+Faculty members (I6)          & 2 & 3 & 4 & 4 & 2 & 15 & Volunteer champions; content used only with consent \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Seven stakeholders meet the threshold. The privacy officer scores low on energy but holds a
+veto, so the privacy impact assessment starts in the first sprint. Students score low on
+decisions and authority and high on need and energy; we involve them through their
+representatives, who will also help recruit pilot users. The College of Arts and Sciences is
+included because the pilot is run with its first-year students. Faculty members score 15 and
+are therefore not key, but the interviews show concern about academic integrity, which the
+scope exclusions address.
+
+%==========================================================================
+\section{Simulated Stakeholder Interviews}
+
+Four semi-structured interviews of 30 to 45 minutes were simulated with key stakeholders. Each
+followed the same guide: current difficulties, expectations of the assistant, needs, constraints,
+and how the person wished to be involved. Table~\ref{tab:p1-int} summarises the results.
+
+\begin{table}[H]
+\centering\small
+\caption[Summary of simulated interviews]{Summary of simulated interviews.}\label{tab:p1-int}
+\begin{tabularx}{\linewidth}{@{}L{2.4cm}YYY@{}}
+\toprule
+Interviewee & Expectations and needs & Constraints and concerns & Consequence for the project \\
+\midrule
+Sponsor (EVP for Education) & A trusted service for the A Semester 2027; short monthly reports; a clear go/no-go point before launch & Fixed launch window; budget ceiling; no reputational incident & MVP first; a quality gate before launch; accuracy is an acceptance criterion \\
+\addlinespace
+Student representatives & Deadlines and course information in one mobile app; help preparing for Late Specialization; full English version & Fear that questions are monitored or affect grades & Deadlines, study planner and bilingual content in the MVP; analytics only with consent \\
+\addlinespace
+Faculty member & Fewer logistics e-mails; insight into difficult topics & Students using the tool to write reports; extra workload; rights over course material & No report writing or grading; course material used only with consent; aligned with UTokyo AI policy \\
+\addlinespace
+IT Center and privacy officer & UTokyo Account sign-in, read-only access to UTAS and UTOL; hosting in Japan; PIA before real data are used & Limited IT staff; no model training on student data & Integrations scheduled early; PIA and security test are gate conditions \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The sponsor said that a smaller set of reliable features is preferable to a complete assistant
+that gives wrong answers. The student representatives asked mainly for a weekly view of what
+each student has to do. Both points are reflected in the MVP.
+
+%==========================================================================
+\section{Project Scope Statement}
+
+Table~\ref{tab:p1-scope} sets out the scope statement. It is the reference for change control
+during Execution: any request outside it goes to the Steering Committee.
+
+\begin{table}[H]
+\centering\small
+\caption[Project scope statement]{Project scope statement.}\label{tab:p1-scope}
+\begin{tabularx}{\linewidth}{@{}L{2.9cm}Y@{}}
+\toprule
+Element & Content \\
+\midrule
+Purpose & Give every UTokyo student a reliable, personalised and bilingual source of academic support, reduce routine work for staff and ensure that AI is used responsibly. \\
+\addlinespace
+Description & A web and mobile (iOS and Android) assistant that combines a large language model with retrieval of official university documents \citep{lewis2020} and read-only data from UTAS and UTOL. Development follows a hybrid approach: phases and gates for governance, two-week Scrum sprints for delivery \citep{schwaber2020}. \\
+\addlinespace
+Results & Course information, deadline reminders, a study planner (including Late Specialization preparation), exam preparation support, resource recommendations and guidance with referral to human advisors. Sign-in with UTokyo Account; integration with UTAS, UTOL and the library catalogue. An administration console, a PIA, security and accessibility reports, a student pilot, staff training and handover to IT operations. \\
+\addlinespace
+Exclusions & Writing reports or answering graded exams; grading students; replacing advisors or counselling services; changing records in UTAS or UTOL; services for staff or alumni; building a language model in-house; languages other than Japanese and English; operation after the post-launch support period. \\
+\addlinespace
+Acceptance criteria & All MVP user stories meet the Definition of Done; at least 90\% correct answers on a 500-question test set in each language, with no critical error on rules or dates; 95\% of responses within 5 seconds; at least 99.5\% availability; PIA approved; no critical or high security finding open; WCAG 2.1 AA accessibility; pilot satisfaction of at least 4.0 out of 5; formal acceptance by the sponsor. \\
+\addlinespace
+Constraints & Launch at the start of the A Semester (October 2027); no deployment during examination periods; budget ceiling of about JPY 100 million including contingency (to be confirmed in Part~3); APPI, GDPR where applicable, and data hosted in Japan; consistency with UTokyo's policy on AI tools; public procurement lead time of about eight weeks. \\
+\addlinespace
+Communication needs & Sponsor weekly; Steering Committee monthly and at each gate; student representatives and pilot students at each sprint review; faculty members through a monthly newsletter; IT, privacy officer and academic affairs in working sessions each sprint. Part~4 details the full plan. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption[Key assumptions shared with Parts 2 to 4]{Key assumptions shared with Parts 2 to 4.}\label{tab:p1-assump}
+\begin{tabularx}{\linewidth}{@{}L{4.2cm}Y@{}}
+\toprule
+Assumption & Value used in this report \\
+\midrule
+Published facts & 28{,}918 students, 4{,}454 international, 3{,}970 academic staff (May 2025); about 3{,}000 entrants a year; UTokyo Account, UTAS and UTOL as core systems \\
+Simulated operational data & About 60{,}000 student inquiries a year, 60\% repeated \\
+Budget ceiling & About JPY 100 million including contingency \\
+Key dates & Execution from January 2027; MVP and pilot April 2027; launch 1 October 2027; closure December 2027 \\
+Dependencies & UTAS and UTOL interfaces available by the fourth sprint; the AI provider accepts hosting in Japan and does not train on university data \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+%==========================================================================
+\section{Project Life Cycle}
+
+The project follows a hybrid life cycle (Figure~\ref{fig:p1-lc}). Predictive phases separated by
+decision gates let the Steering Committee control scope, cost and compliance. Within Execution,
+the product is built in two-week sprints so that feedback from students can change priorities
+as the work progresses \citep{pmi2021}. The dates follow UTokyo's academic calendar, in which
+the S Semester starts in April and the A Semester in October.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[font=\small,
+  phase/.style={draw,thick,minimum height=1.15cm,align=center,text width=#1},
+  gate/.style={diamond,draw,thick,fill=black!8,inner sep=1pt,font=\scriptsize},
+  arr/.style={-{Stealth[length=2mm]},thick}]
+  \node[phase=2.0cm] (P1) at (0,0) {Initiation\\ \footnotesize Sep--Oct 2026};
+  \node[gate,right=0.2cm of P1] (G1) {G1};
+  \node[phase=2.0cm,right=0.2cm of G1] (P2) {Planning\\ \footnotesize Nov--Dec 2026};
+  \node[gate,right=0.2cm of P2,fill=black!30] (G2) {G2};
+  \node[phase=3.9cm,right=0.2cm of G2] (P3) {Execution (Scrum)\\ \footnotesize Jan--Sep 2027\\ \footnotesize MVP and pilot from April};
+  \node[gate,right=0.2cm of P3] (G3) {G3};
+  \node[phase=2.2cm,right=0.2cm of G3] (P4) {Launch and closure\\ \footnotesize Oct--Dec 2027};
+  \draw[arr] (P1)--(G1); \draw[arr] (G1)--(P2); \draw[arr] (P2)--(G2);
+  \draw[arr] (G2)--(P3); \draw[arr] (P3)--(G3); \draw[arr] (G3)--(P4);
+  \node[above=0.35cm of G2,font=\footnotesize\itshape] (H) {current position};
+  \draw[-{Stealth},thin] (H)--(G2);
+  \draw[thick] ([yshift=-0.9cm]P1.west) -- ([yshift=-0.9cm]P4.east)
+    node[pos=0.5,below=2pt,font=\footnotesize] {Monitoring and control, stakeholder engagement and risk management throughout};
+\end{tikzpicture}
+\caption[Hybrid project life cycle]{Hybrid life cycle. G1: charter approved (30 October 2026); G2: authorisation to execute
+(this meeting); G3: go/no-go decision for launch (10 September 2027).}\label{fig:p1-lc}
+\end{figure}
+
+Initiation is complete: the business case, charter, stakeholder register and interviews were
+approved at Gate~1. Planning is being finalised with the product backlog, schedule, budget and
+risk plan presented in Parts 2 to 4. If Gate~2 is approved, procurement of AI and cloud services
+starts in December 2026 and the first sprint begins on 11 January 2027. The MVP is released to
+pilot students at Komaba at the start of the S Semester in April 2027, the pilot runs through
+the July examinations, and the full release follows in September before the October launch.
+
+%==========================================================================
+\section{Conclusion}
+
+Initiation has established the need for the assistant, six measurable objectives, the key
+stakeholders and a scope that reflects their expectations. The main conditions for success are
+accurate answers in both languages and early approval of the privacy impact assessment; both
+appear in the acceptance criteria and the gate conditions. The project team asks the Steering
+Committee to approve the scope statement and stakeholder register as the project baseline and
+to authorise entry into the Execution phase.
+
