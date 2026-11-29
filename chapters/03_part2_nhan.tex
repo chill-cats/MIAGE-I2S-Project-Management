@@ -542,8 +542,114 @@ it is not an individual productivity target. If forecasts threaten the agreed mi
 the Product Owner and Project Manager propose corrective action, with changes to baseline
 commitments submitted to the Steering Committee.
 
-\section{Product Mockup (optional)}
-[To be written by Nhan.]
+\section{Product Mockup}
+
+Figure~\ref{fig:p2-mockup} illustrates the student dashboard for the Komaba pilot.
+It combines the weekly overview (US3), reminders (US4), study planning (US5)
+and source-based answers with human referral (US2, US6 and US8). The language
+selector supports US7, while answer feedback supports US10. The screen assumes
+that the student has already signed in with a university account (US1).
+All tasks, dates and answer text below are illustrative, not official university guidance.
+
+\begin{figure}[htbp]
+\centering
+\begingroup
+\definecolor{p2navy}{HTML}{17324D}
+\definecolor{p2teal}{HTML}{176B69}
+\definecolor{p2paper}{HTML}{F3F6F9}
+\definecolor{p2line}{HTML}{CBD5DF}
+\definecolor{p2muted}{HTML}{46596B}
+% UI text uses its own line spacing, independent of the report's prose.
+\setstretch{1}
+\begin{tikzpicture}[
+  x=1cm,y=1cm,
+  font=\sffamily\fontsize{9}{11}\selectfont,
+  text=p2navy,
+  ui/.style={anchor=north west,align=left,inner sep=0pt},
+  card/.style={draw=p2line,fill=white,rounded corners=3pt},
+  muted/.style={text=p2muted},
+  smalltext/.style={font=\sffamily\fontsize{8}{10}\selectfont},
+  button/.style={draw=p2teal,fill=p2teal,text=white,rounded corners=3pt,
+    minimum height=0.55cm,inner xsep=8pt,font=\sffamily\bfseries\fontsize{8}{10}\selectfont}
+]
+% All styles and colours are local to this figure; no extra packages required.
+\filldraw[fill=p2paper,draw=p2line,rounded corners=5pt] (0,0) rectangle (15.7,14.6);
+\fill[p2navy] (0,13.25) rectangle (15.7,14.45);
+\node[ui,text=white,font=\sffamily\bfseries\large] at (0.4,14.16) {UTokyo Academic Assistant};
+\node[ui,text=white,smalltext] at (0.4,13.67) {Komaba pilot\quad /\quad Student workspace};
+\node[draw=white,text=white,rounded corners=2pt,inner sep=6pt,smalltext]
+  at (12.2,13.87) {\textbf{EN} / JA};
+\node[text=white,smalltext] at (14.35,13.87) {My account};
+\node[ui,text=p2teal,font=\sffamily\bfseries\small] at (0.4,12.94)
+  {My week\qquad Ask the assistant\qquad Study planner\qquad Support};
+\draw[p2teal,line width=1.5pt] (0.4,12.48) -- (1.86,12.48);
+\draw[p2line] (0.4,12.4) -- (15.3,12.4);
+\node[ui,font=\sffamily\bfseries\Large] at (0.4,12.07) {Your week, at a glance};
+\node[ui,muted] at (0.4,11.48) {5--11 April 2027\quad |\quad First year, Junior Division};
+\node[ui,smalltext,muted] at (12.18,11.94) {DEMONSTRATION\\No official dates};
+
+% Weekly planner: student-created tasks are distinct from source deadlines.
+\draw[card] (0.4,6.95) rectangle (9.45,10.98);
+\node[ui,font=\sffamily\bfseries\small] at (0.7,10.65) {Weekly study plan};
+\node[button,anchor=north east] at (9.15,10.76) {+ Add task};
+\node[ui,smalltext,muted] at (0.7,10.12) {Personal tasks\quad /\quad Select a task to edit or reschedule};
+\foreach \x/\day/\date in {0.7/Mon/5,2.43/Tue/6,4.16/Wed/7,5.89/Thu/8,7.62/Fri/9}{
+  \fill[p2paper,rounded corners=2pt] (\x,7.55) rectangle (\x+1.56,9.72);
+  \node[ui,font=\sffamily\bfseries\fontsize{9}{11}\selectfont] at (\x+0.12,9.55) {\day\ \date};
+}
+\node[ui,text width=1.30cm,smalltext] at (0.82,9.03) {Calculus\\revision};
+\node[ui,text width=1.30cm,smalltext] at (2.55,9.03) {Read\\notes};
+\node[ui,text width=1.30cm,smalltext] at (4.28,9.03) {Prepare\\questions};
+\node[ui,text width=1.30cm,smalltext] at (6.01,9.03) {Review\\rules};
+\node[ui,text width=1.30cm,smalltext] at (7.74,9.03) {Weekly\\recap};
+% Separate rows prevent wrapped titles from displacing duration and status.
+\foreach \x/\minutes/\status in {0.82/45/Planned,2.55/30/Done,4.28/20/Planned,6.01/30/Planned,7.74/20/Planned}{
+  \node[ui,smalltext] at (\x,8.3) {\textbf{\minutes\ min}};
+  \node[ui,smalltext] at (\x,7.91) {\status};
+}
+\node[ui,smalltext,muted] at (0.7,7.3) {Weekend: no tasks planned\qquad View full week};
+
+% Deadline panel includes provenance and a reminder preference.
+\draw[card] (9.7,6.95) rectangle (15.3,10.98);
+\node[ui,font=\sffamily\bfseries\small] at (10,10.65) {Upcoming deadlines};
+\node[ui,text width=4.95cm] at (10,10.08) {\textbf{07 Apr / 17:00}\quad Assignment\\Calculus I\quad\textcolor{p2muted}{Source: UTOL}};
+\draw[p2line] (10,9.21) -- (15,9.21);
+\node[ui,text width=4.95cm] at (10,8.98) {\textbf{09 Apr / 12:00}\quad Registration\\Course selection\quad\textcolor{p2muted}{Source: UTAS}};
+\node[ui,smalltext,text=p2teal] at (10,8.02) {Reminders: ON\quad /\quad 1 day before};
+\node[ui,smalltext,muted] at (10,7.5) {Manage reminders\quad |\quad Open source};
+
+% Grounded answer, visible uncertainty, referral, and feedback.
+\draw[card] (0.4,0.85) rectangle (15.3,6.67);
+\node[ui,font=\sffamily\bfseries\small] at (0.7,6.34) {Ask the assistant};
+\fill[p2paper,rounded corners=3pt] (0.7,5.15) rectangle (15,5.86);
+\node[ui] at (0.93,5.62) {How should I prepare for Late Specialization?};
+\node[button] at (14.3,5.51) {Send};
+\node[ui,text width=9.0cm] at (0.7,4.83) {\textbf{Start with the official Junior Division requirements.}\\[5pt]
+  Check the current guidance for your intended department, note the relevant
+  dates, and add preparation tasks to your study plan.};
+\node[ui,text width=9.0cm,smalltext,text=p2teal] at (0.7,3.35)
+  {\textbf{Source [1]}\quad Junior Division guidance\\Open official document\quad /\quad Sample citation};
+\node[ui,text width=9.0cm,smalltext,muted] at (0.7,2.43)
+  {I cannot confirm individual eligibility or guarantee admission.\\An academic advisor can review your situation.};
+\node[button,anchor=west] at (0.7,1.38) {+ Add preparation task};
+\node[ui,text width=4.2cm,smalltext,muted] at (5.35,1.65)
+  {Helpful?\quad Yes / No\\Report a problem};
+\draw[p2line] (10.05,1.15) -- (10.05,4.88);
+\node[ui,text width=4.45cm,font=\sffamily\bfseries\small] at (10.4,4.8) {Need individual advice?};
+\node[ui,text width=4.45cm] at (10.4,4.14) {Junior Division\\Academic Affairs\\[7pt]
+  Find the appropriate advisor and official contact details.};
+\node[button,anchor=west] at (10.4,1.8) {View university contacts};
+\end{tikzpicture}
+\endgroup
+\caption[Student dashboard mockup]{TikZ concept for the student dashboard in English.
+Tasks, deadlines and citations are illustrative placeholders.}
+\label{fig:p2-mockup}
+\end{figure}
+
+The same core functions are intended for mobile: the weekly plan, deadlines and
+assistant panels stack vertically, with language selection and support remaining
+accessible. This concept illustrates the student journey; bilingual equivalence,
+responsive behaviour and accessibility still require prototype testing with students.
 
 %--------------------------------------------------------------------------
 % Example table (copy, then delete this comment block):
