@@ -150,7 +150,7 @@ The MVP products must comply with the quality requirements established in Part~1
 student data are used, \acrshort{pia} must be approved. The hosting will be in Japan, with
 read-only intergrations. The model does not allowed to be trained on student data.
 Before release, the agreed answer accuracy, response time, availability, security and accessibility criteria
-must be meet as in Table~\ref{tab:p1-score}, with all \acrshort{mvp} user stories meeting
+must be met as in Table~\ref{tab:p1-scope}, with all \acrshort{mvp} user stories meeting
 the Definition of Done. Pilot student's satisfaction must reach at least 80\%, and formal
 acceptance depends on the sponsor.
 
@@ -164,16 +164,220 @@ Feedbacks from pilot phase will decide the rediness to deploy at university scal
 
 % Slide 6
 \section{User Stories and Acceptance Criteria}
-[To be written by Nhan. About 8 to 12 user stories.]
+Based on the feature list and the \acrshort{mvp} scope, we define 12 user stories in
+Table~\ref{tab:p2-stories}. US1--US10 support the April 2027 pilot; US11--US12 are planned
+for later releases. Each story identifies a user need, its expected value and observable
+acceptance criteria.
+
+\begingroup
+\small
+\begin{longtable}{@{}L{2.3cm}L{5.7cm}L{\dimexpr\linewidth-8cm-4\tabcolsep\relax}@{}}
+\caption[Product user stories]{User stories and acceptance criteria for the \acrshort{mvp} and later releases.}\label{tab:p2-stories}\\
+\toprule
+ID & User story & Acceptance criteria \\
+\midrule
+\endfirsthead
+\toprule
+ID & User story & Acceptance criteria \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+US1 --- Sign in (F1) & As a student, I want to sign in with my \acrshort{utokyo} Account so that I can securely access my academic information. &  Valid accounts can sign in; failed authentication prevents access; students can access only their authorised data. \\
+\addlinespace
+US2 --- Academic answers (F2) & As a first-year student, I want to ask questions about courses and registration so that I can understand university requirements. & Answers cite validated official sources; questions not supported by those sources trigger an uncertainty message and a relevant university referral. \\
+\addlinespace
+US3 --- Deadline overview (F1, F3) & As a student, I want to see my academic deadlines in one weekly view so that I can organise upcoming work. & Relevant registration, assignment and examination dates match their sources; each entry identifies its course or procedure; university records remain unchanged. \\
+\addlinespace
+US4 --- Reminders (F3) & As a student, I want reminders before important deadlines so that I can complete tasks on time. & Students can enable or disable reminders; enabled reminders arrive at the configured time and identify the task and deadline; disabled reminders are not sent. \\
+\addlinespace
+US5 --- Study planner (F4) & As a student, I want to organise study and revision tasks in a weekly planner so that I can balance my workload. & Students can create, reschedule and mark tasks complete; saved changes appear in the weekly view alongside academic deadlines and remain available after signing in again. \\
+\addlinespace
+US6 --- Late Specialization (F4) & As a first-year Komaba student, I want guidance on Late Specialization requirements so that I can prepare my study plan. & Guidance cites validated Junior Division rules and relevant dates; it makes no admission guarantee and refers individual eligibility questions to an advisor. \\
+\addlinespace
+US7 --- Bilingual access (F8) & As an international student, I want to use the assistant in English or Japanese so that I can understand information in my preferred language. & Students can switch languages; navigation and core functions work in both languages on web and mobile; equivalent questions return consistent rules and dates. \\
+\addlinespace
+US8 --- Human support (F7) & As a student needing individual advice, I want to find the appropriate university contact so that I can obtain help beyond the assistant's capabilities. & Referrals provide a relevant service name and validated contact details or link; they are available when an answer is uncertain or human advice is needed. \\
+\addlinespace
+US9 --- Content maintenance (F9) & As an authorised academic affairs officer, I want to update approved information so that students receive current guidance. & Only authorised staff can publish changes; published updates become available to the assistant; the editor and update time are recorded. \\
+\addlinespace
+US10 --- Feedback (F9) & As a pilot student, I want to rate an answer and report a problem so that the university can improve the service. & Students can submit a rating and an optional comment; submission is acknowledged; authorised staff can review feedback without exposing it to other students. \\
+\addlinespace
+US11 --- Exam preparation (F5) & As a student preparing for an examination, I want explanations of difficult concepts so that I can improve my understanding. & Explanations use authorised course material and cite it; requests to complete graded examinations or write assessed reports are declined. \\
+\addlinespace
+US12 --- Resource recommendations (F6) & As a student, I want relevant learning resources so that I can study topics I find difficult. & Recommendations explain their relevance and link to approved course resources or library entries; existing access restrictions are respected. \\
+\end{longtable}
+\endgroup
+
+All stories should also satisfy the shared privacy, security, accessibility and
+performance requirements. These requirements are included in the Definition of Done,
+alongside the story-specific criteria above.
 
 \section{Product Backlog and Roadmap}
-[To be written by Nhan.]
+The product backlog translates the user stories into an ordered list of work maintained
+by the Product Owner. Its initial order reflects student value, technical dependencies
+and the April 2027 pilot deadline. The backlog is reviewed after each sprint using
+stakeholder feedback and delivery evidence. Table~\ref{tab:p2-backlog} presents a
+provisional order; the prioritisation method is detailed in Section~\ref{sec:p2-prioritisation}.
+
+\begin{table}[H]
+\centering\small
+\caption[Initial product backlog]{Initial product backlog, grouped by delivery purpose.}\label{tab:p2-backlog}
+\begin{tabularx}{\linewidth}{@{}L{0.8cm}L{4.4cm}YL{1.7cm}@{}}
+\toprule
+Order & User stories & Delivery purpose & Target \\
+\midrule
+1 & US1: Sign-in & Establish secure access and personal academic context. & \acrshort{mvp} \\
+\addlinespace
+2 & US9: Content maintenance & Enable authorised staff to maintain validated information. & \acrshort{mvp} \\
+\addlinespace
+3 & US2: Academic answers; US8: Human support & Provide reliable answers and referral when needed. & \acrshort{mvp} \\
+\addlinespace
+4 & US7: Bilingual access & Make core journeys usable in Japanese and English. & \acrshort{mvp} \\
+\addlinespace
+5 & US3: Deadline overview & Consolidate relevant academic dates in a weekly view. & \acrshort{mvp} \\
+\addlinespace
+6 & US4: Reminders; US5: Study planner & Help students act on deadlines and organise study. & \acrshort{mvp} \\
+\addlinespace
+7 & US6: Late Specialization & Support first-year academic planning. & \acrshort{mvp} \\
+\addlinespace
+8 & US10: Feedback & Collect evidence for pilot improvements. & \acrshort{mvp} \\
+\addlinespace
+9 & US11: Exam preparation & Extend learning support using authorised course material. & After pilot \\
+\addlinespace
+10 & US12: Resource recommendations & Connect students with relevant learning resources. & After pilot \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+This order guides backlog refinement rather than imposing a strict sequence of development.
+Bilingual design begins with the first student-facing features, and integration work starts
+early because the \acrshort{utas} and \acrshort{utol} interfaces are assumed to be available
+by the fourth sprint (Table~\ref{tab:p1-assump}). Grouped stories remain separate backlog
+items and are refined into work small enough to complete within a sprint. The team selects
+items for each sprint according to their readiness, dependencies and available capacity.
+
+Table~\ref{tab:p2-roadmap} links the backlog to the milestones agreed in Part~1. Detailed
+resource allocation and scheduling are developed in Part~3.
+
+\begin{table}[H]
+\centering\small
+\caption[Product release roadmap]{Product release roadmap aligned with the project baseline.}\label{tab:p2-roadmap}
+\begin{tabularx}{\linewidth}{@{}L{2.8cm}YY@{}}
+\toprule
+Period & Delivery focus & Expected outcome \\
+\midrule
+January--March 2027 & Build and validate US1--US10; establish integrations and approved content; complete privacy, security and accessibility checks. & \acrshort{mvp} ready for the April pilot, subject to the agreed release conditions. \\
+\addlinespace
+April--July 2027 & Pilot with at least 1{,}000 first-year Komaba students; fix defects and improve usability and answer quality. & Evidence on student satisfaction, usage and reliability through the July examinations. \\
+\addlinespace
+August--September 2027 & Refine the product, extend validated content to other faculties and deliver US11--US12 subject to readiness. & Release candidate assessed at the 10 September go/no-go gate; full release prepared before launch. \\
+\addlinespace
+1 October 2027 & Launch university-wide at the start of the A Semester. & Service available to all students. \\
+\addlinespace
+October--December 2027 & Provide post-launch support, staff training and operational handover. & Transfer to \acrshort{it} operations and project closure in December. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Privacy assessment, integration testing, security testing, accessibility verification and
+operational preparation are tracked as enabling backlog items alongside the user stories.
+The \acrshort{pia} starts in the first sprint and must be approved before real student data
+are used. Deployments are scheduled outside examination periods, including during the pilot.
+The release conditions in Table~\ref{tab:p1-scope} apply at the relevant gates.
+
+The roadmap is a planning forecast. Sprint reviews may change the order of work, while
+changes to the approved scope, budget or launch commitments require Steering Committee
+approval. If US11 or US12 cannot meet the launch acceptance criteria, their treatment must
+be agreed through that process rather than silently removed from the committed scope.
 
 % Slide 7
-\section{Prioritisation: Cost of Delay and \acrshort{wsjf}}
-[To be written by Nhan.]
+\section{Prioritisation: Cost of Delay and \acrshort{wsjf}}\label{sec:p2-prioritisation}
+The backlog is prioritised using relative Cost of Delay (\acrshort{cod}) and
+Weighted Shortest Job First (\acrshort{wsjf}). Cost of Delay represents the relative
+value lost by postponing an item. For this case, it combines user/business value (BV),
+time criticality (TC), and risk reduction or opportunity enablement (RR/OE):
+\[
+  \mathrm{CoD} = \mathrm{BV} + \mathrm{TC} + \mathrm{RR/OE},
+  \qquad
+  \mathrm{WSJF} = \frac{\mathrm{CoD}}{\mathrm{Job\ size}}.
+\]
+A higher \acrshort{wsjf} indicates more value protected per unit of estimated work.
+It guides selection among items that are ready to start.
 
-\section{Story Point Estimation}
+The scores in Table~\ref{tab:p2-wsjf} are proposed planning assumptions for this simulated
+case, not measured financial losses or estimates already agreed by the development team.
+Each component uses the same relative scale of 1, 2, 3, 5, 8 and 13, where a larger
+number indicates greater value, urgency or risk reduction. BV reflects student usefulness
+and reduced administrative work; TC reflects the consequences of missing the April pilot
+or a time-sensitive academic deadline; RR/OE reflects safer operation, learning from the
+pilot and enabling other features. The components have equal weight.
+
+Job size is a provisional relative effort estimate on the same numerical scale, used as
+a proxy for duration under comparable team capacity. It is not a number of days. These
+estimates are inputs to the story-point discussion in Section~\ref{sec:p2-estimation}
+and must be validated by the development team before sprint commitments. Shared integration
+and platform work must be estimated once, rather than charged in full to every story.
+
+\begin{table}[H]
+\centering\small
+\caption[Cost of Delay and WSJF scores]{Proposed relative Cost of Delay and \acrshort{wsjf} scores, in descending score order.}\label{tab:p2-wsjf}
+\begin{tabularx}{\linewidth}{@{}cYrrrrrr@{}}
+\toprule
+Rank & User story & BV & TC & RR/OE & CoD & Size & WSJF \\
+\midrule
+1 & US8: Human support & 5 & 8 & 13 & 26 & 3 & 8.67 \\
+2 & US10: Feedback & 5 & 8 & 8 & 21 & 3 & 7.00 \\
+3 & US4: Reminders & 8 & 8 & 3 & 19 & 3 & 6.33 \\
+4 & US9: Content maintenance & 8 & 8 & 13 & 29 & 5 & 5.80 \\
+5 & US3: Deadline overview & 13 & 13 & 5 & 31 & 8 & 3.88 \\
+6 & US1: Sign-in & 8 & 8 & 13 & 29 & 8 & 3.63 \\
+6 & US7: Bilingual access & 13 & 8 & 8 & 29 & 8 & 3.63 \\
+8 & US6: Late Specialization & 8 & 5 & 5 & 18 & 5 & 3.60 \\
+9 & US5: Study planner & 13 & 8 & 5 & 26 & 8 & 3.25 \\
+10 & US2: Academic answers & 13 & 8 & 8 & 29 & 13 & 2.23 \\
+11 & US12: Resource recommendations & 5 & 3 & 3 & 11 & 8 & 1.38 \\
+12 & US11: Exam preparation & 8 & 3 & 3 & 14 & 13 & 1.08 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+For example, US8 (human support) has $\mathrm{CoD}=5+8+13=26$ and
+$\mathrm{WSJF}=26/3=8.67$. US3 (deadline overview) has the highest absolute
+$\mathrm{CoD}=13+13+5=31$, but its larger size gives
+$\mathrm{WSJF}=31/8=3.88$. Scores are rounded to two decimal places for display;
+ranking uses the unrounded values. US1 and US7 share rank 6.
+
+Human referral receives a high risk-reduction score because it provides a route to
+qualified staff when the assistant cannot answer safely. Feedback scores highly because
+it enables early learning from the pilot at relatively low effort. Deadline information
+has high time criticality because a missed registration or examination date cannot simply
+be recovered later. Sign-in and content maintenance enable secure personalisation and
+trusted answers, while bilingual access is central to the international-student value
+proposition. Exam preparation and resource recommendations have lower time criticality
+because they are outside the agreed pilot scope.
+
+The numerical ranking does not replace dependencies or release commitments. US4 cannot
+deliver reliable reminders before the deadline data in US3 are available; personalised
+features depend on US1 and the relevant integrations. US9 supports validated content for
+US2, and US7 must be developed alongside the student-facing journeys. US10 can be prepared
+early, but meaningful answer feedback requires a working answer service. US2 remains an
+essential \acrshort{mvp} item despite its lower ratio: its larger implementation effort
+reduces its score, not its necessity.
+
+Table~\ref{tab:p2-backlog} therefore remains a provisional sequence based on dependencies,
+while Table~\ref{tab:p2-wsjf} guides choices among ready items within the relevant release.
+All US1--US10 remain required for the pilot. Privacy, security and accessibility gates
+cannot be postponed because another story scores higher. US11 and US12 remain planned
+after the pilot, with US12 ahead of US11 when both are ready and no new evidence changes
+their relative value.
+
+The Product Owner reviews value and urgency with stakeholders, and developers review size
+during backlog refinement. Small score differences should not be overinterpreted: for
+example, increasing US8's size from 3 to 5 lowers its score to $26/5=5.20$, below US9.
+Scores and ordering are revisited when estimates, dependencies or pilot evidence change.
+
+\section{Story Point Estimation}\label{sec:p2-estimation}
 [To be written by Nhan.]
 
 % Slide 8
