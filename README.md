@@ -43,8 +43,9 @@ or press `Cmd+Option+B` / `Ctrl+Alt+B` in VS Code with LaTeX Workshop.
 3. **Tables:** use `booktabs` (`\toprule`, `\midrule`, `\bottomrule`), no vertical lines,
    no colours. Caption above the table. Example tables are in the comments of chapters 3 and 4.
 4. **Figures:** put files in `figures/`, caption below the figure.
-5. **Citations:** add entries to `references.bib`, cite with `\citep{key}` → (Author, Year)
-   or `\citet{key}` → Author (Year). Only cited entries appear in the reference list.
+5. **Citations:** add entries to `references.bib`, cite with `\citep{key}` → [1]
+   or `\citet{key}` → Author [1]. Use the natbib-compatible IEEE style (`IEEEtranN`).
+   Only cited entries appear in the reference list.
 6. **Shared numbers:** budget, dates and scope must match Table 2.7 (`tab:p1-assump`)
    in Chapter 2. If a number needs to change, tell the group before changing it.
 7. **Git:** pull before you start and commit small changes with clear messages.
